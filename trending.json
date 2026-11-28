@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:01:19.009602+00:00",
+  "generated_at": "2026-11-28T22:42:06.203507+00:00",
   "subreddits": [
     "aktier",
     "investingsweden",
@@ -113,16 +113,6 @@
       "detail_url": "https://allaaktier.se/bolag/yubico"
     },
     {
-      "ticker": "BEAMMWAVE",
-      "company_name": "BeammWave",
-      "trend7d": 0.77,
-      "discord_members": 1508,
-      "facebook_members": null,
-      "market_cap": 920644722.0,
-      "owner_count": 821,
-      "detail_url": "https://allaaktier.se/bolag/beammwave"
-    },
-    {
       "ticker": "GOOBIT",
       "company_name": "Goobit",
       "trend7d": 0.76,
@@ -131,6 +121,16 @@
       "market_cap": 24968675.0,
       "owner_count": 567,
       "detail_url": "https://allaaktier.se/bolag/goobit"
+    },
+    {
+      "ticker": "BEAMMWAVE",
+      "company_name": "BeammWave",
+      "trend7d": 0.75,
+      "discord_members": 1507,
+      "facebook_members": null,
+      "market_cap": 920644722.0,
+      "owner_count": 821,
+      "detail_url": "https://allaaktier.se/bolag/beammwave"
     },
     {
       "ticker": "EATGOOD",
@@ -201,16 +201,6 @@
       "market_cap": 120553455.0,
       "owner_count": 802,
       "detail_url": "https://allaaktier.se/bolag/mresell"
-    },
-    {
-      "ticker": "FLEXQUBE",
-      "company_name": "FlexQube",
-      "trend7d": 0.44,
-      "discord_members": 113,
-      "facebook_members": null,
-      "market_cap": 416732712.0,
-      "owner_count": 321,
-      "detail_url": "https://allaaktier.se/bolag/flexqube"
     },
     {
       "ticker": "GRANGEX",
@@ -433,6 +423,16 @@
       "detail_url": "https://allaaktier.se/bolag/leading-edge-materials"
     },
     {
+      "ticker": "FLEXQUBE",
+      "company_name": "FlexQube",
+      "trend7d": 0.14,
+      "discord_members": 112,
+      "facebook_members": null,
+      "market_cap": 416732712.0,
+      "owner_count": 321,
+      "detail_url": "https://allaaktier.se/bolag/flexqube"
+    },
+    {
       "ticker": "GOLD-TOWN-GAMES",
       "company_name": "Gold Town Games",
       "trend7d": 0.12,
@@ -461,16 +461,6 @@
       "market_cap": 596250000.0,
       "owner_count": 568,
       "detail_url": "https://allaaktier.se/bolag/envar"
-    },
-    {
-      "ticker": "BIOEXTRAX",
-      "company_name": "Bioextrax",
-      "trend7d": 0.11,
-      "discord_members": 804,
-      "facebook_members": 280,
-      "market_cap": 142321839.0,
-      "owner_count": 550,
-      "detail_url": "https://allaaktier.se/bolag/bioextrax"
     },
     {
       "ticker": "CLOETTA",
@@ -511,6 +501,16 @@
       "market_cap": 29441775264.0,
       "owner_count": 2613,
       "detail_url": "https://allaaktier.se/bolag/international-petroleum"
+    },
+    {
+      "ticker": "DLABORATORY-SWEDEN",
+      "company_name": "Dlaboratory Sweden",
+      "trend7d": 0.06,
+      "discord_members": 130,
+      "facebook_members": null,
+      "market_cap": 108179362.0,
+      "owner_count": 219,
+      "detail_url": "https://allaaktier.se/bolag/dlaboratory-sweden"
     }
   ],
   "twitter_mentions": 0,
@@ -518,8 +518,8 @@
   "min_mentions": 2,
   "trending": [],
   "stats": {
-    "total_posts_fetched": 63,
-    "tickers_with_any_mentions": 4,
+    "total_posts_fetched": 54,
+    "tickers_with_any_mentions": 3,
     "allaaktier_hot_count": 50,
     "twitter_mentions_count": 0
   }
