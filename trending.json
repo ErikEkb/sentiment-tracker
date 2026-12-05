@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:52:28.034965+00:00",
+  "generated_at": "2026-12-05T03:26:40.061860+00:00",
   "subreddits": [
     "aktier",
     "investingsweden",
@@ -173,16 +173,6 @@
       "detail_url": "https://allaaktier.se/bolag/premium-snacks-nordic"
     },
     {
-      "ticker": "ALLIGATOR-BIOSCIENCE",
-      "company_name": "Alligator Bioscience",
-      "trend7d": 0.7,
-      "discord_members": 546,
-      "facebook_members": null,
-      "market_cap": 28188045.0,
-      "owner_count": 1619,
-      "detail_url": "https://allaaktier.se/bolag/alligator-bioscience"
-    },
-    {
       "ticker": "HANSA-BIOPHARMA",
       "company_name": "Hansa Biopharma",
       "trend7d": 0.67,
@@ -201,6 +191,16 @@
       "market_cap": 14816719073.0,
       "owner_count": 570,
       "detail_url": "https://allaaktier.se/bolag/ratos"
+    },
+    {
+      "ticker": "ALLIGATOR-BIOSCIENCE",
+      "company_name": "Alligator Bioscience",
+      "trend7d": 0.64,
+      "discord_members": 545,
+      "facebook_members": null,
+      "market_cap": 28188045.0,
+      "owner_count": 1619,
+      "detail_url": "https://allaaktier.se/bolag/alligator-bioscience"
     },
     {
       "ticker": "INTEGRUM",
@@ -223,6 +223,16 @@
       "detail_url": "https://allaaktier.se/bolag/soder-sportfiske"
     },
     {
+      "ticker": "GRANGEX",
+      "company_name": "GRANGEX",
+      "trend7d": 0.57,
+      "discord_members": 1022,
+      "facebook_members": 305,
+      "market_cap": 376833079.0,
+      "owner_count": 1137,
+      "detail_url": "https://allaaktier.se/bolag/grangex"
+    },
+    {
       "ticker": "OVZON",
       "company_name": "Ovzon",
       "trend7d": 0.54,
@@ -231,16 +241,6 @@
       "market_cap": 4640016756.0,
       "owner_count": 3354,
       "detail_url": "https://allaaktier.se/bolag/ovzon"
-    },
-    {
-      "ticker": "GRANGEX",
-      "company_name": "GRANGEX",
-      "trend7d": 0.5,
-      "discord_members": 1022,
-      "facebook_members": 305,
-      "market_cap": 376833079.0,
-      "owner_count": 1137,
-      "detail_url": "https://allaaktier.se/bolag/grangex"
     },
     {
       "ticker": "ZENITH-ENERGY",
@@ -323,16 +323,6 @@
       "detail_url": "https://allaaktier.se/bolag/chargepanel"
     },
     {
-      "ticker": "GLYCOREX-TRANSPLANTATION",
-      "company_name": "Glycorex Transplantation",
-      "trend7d": 0.28,
-      "discord_members": 192,
-      "facebook_members": null,
-      "market_cap": 67972133.0,
-      "owner_count": 571,
-      "detail_url": "https://allaaktier.se/bolag/glycorex-transplantation"
-    },
-    {
       "ticker": "REDSENSE-MEDICAL",
       "company_name": "Redsense Medical",
       "trend7d": 0.26,
@@ -356,7 +346,7 @@
       "ticker": "ATLAS-COPCO",
       "company_name": "Atlas Copco",
       "trend7d": 0.22,
-      "discord_members": 99,
+      "discord_members": 98,
       "facebook_members": null,
       "market_cap": 918217862093.0,
       "owner_count": 17604,
@@ -371,6 +361,16 @@
       "market_cap": 46355624.0,
       "owner_count": 179,
       "detail_url": "https://allaaktier.se/bolag/kontigo-care"
+    },
+    {
+      "ticker": "AIK-FOTBOLL",
+      "company_name": "AIK Fotboll",
+      "trend7d": 0.22,
+      "discord_members": 235,
+      "facebook_members": null,
+      "market_cap": 42697188.0,
+      "owner_count": 523,
+      "detail_url": "https://allaaktier.se/bolag/aik-fotboll"
     },
     {
       "ticker": "BIOVICA-INTERNATIONAL",
@@ -391,16 +391,6 @@
       "market_cap": 10724994300.0,
       "owner_count": 3968,
       "detail_url": "https://allaaktier.se/bolag/storytel"
-    },
-    {
-      "ticker": "MAHVIE-MINERALS",
-      "company_name": "Mahvie Minerals",
-      "trend7d": 0.19,
-      "discord_members": 368,
-      "facebook_members": null,
-      "market_cap": 48726800.0,
-      "owner_count": 1417,
-      "detail_url": "https://allaaktier.se/bolag/mahvie-minerals"
     },
     {
       "ticker": "VO2-CAP",
@@ -443,6 +433,16 @@
       "detail_url": "https://allaaktier.se/bolag/bioinvent-international"
     },
     {
+      "ticker": "INVESTOR",
+      "company_name": "Investor",
+      "trend7d": 0.15,
+      "discord_members": 446,
+      "facebook_members": null,
+      "market_cap": 1275576519416.0,
+      "owner_count": 18085,
+      "detail_url": "https://allaaktier.se/bolag/investor"
+    },
+    {
       "ticker": "BOTNIA-GOLD",
       "company_name": "Botnia Gold",
       "trend7d": 0.15,
@@ -483,6 +483,16 @@
       "detail_url": "https://allaaktier.se/bolag/mresell"
     },
     {
+      "ticker": "GLYCOREX-TRANSPLANTATION",
+      "company_name": "Glycorex Transplantation",
+      "trend7d": 0.1,
+      "discord_members": 192,
+      "facebook_members": null,
+      "market_cap": 67972133.0,
+      "owner_count": 571,
+      "detail_url": "https://allaaktier.se/bolag/glycorex-transplantation"
+    },
+    {
       "ticker": "LOHILO-FOODS",
       "company_name": "Lohilo Foods",
       "trend7d": 0.1,
@@ -501,16 +511,6 @@
       "market_cap": 45316953.0,
       "owner_count": 124,
       "detail_url": "https://allaaktier.se/bolag/uswe-sports"
-    },
-    {
-      "ticker": "TOURN-INTERNATIONAL",
-      "company_name": "Tourn International",
-      "trend7d": 0.09,
-      "discord_members": 149,
-      "facebook_members": 120,
-      "market_cap": 29162517.0,
-      "owner_count": 149,
-      "detail_url": "https://allaaktier.se/bolag/tourn-international"
     }
   ],
   "twitter_mentions": 0,
@@ -522,21 +522,22 @@
       "company_name": "Alligator Bioscience",
       "sector": "Discovered",
       "discovered": true,
-      "mentions": 2,
-      "velocity_mentions_per_day": 0.67,
+      "mentions": 3,
+      "velocity_mentions_per_day": 1.0,
       "avg_sentiment": 1.0,
       "avg_upvote_ratio": 0.5,
       "label": "bullish",
-      "trending_score": 2.0,
+      "trending_score": 3.0,
       "sample_posts": [
         "https://www.flashback.org/sp96528641",
-        "https://www.flashback.org/sp96528946"
+        "https://www.flashback.org/sp96528946",
+        "https://www.flashback.org/sp96536193"
       ]
     }
   ],
   "stats": {
-    "total_posts_fetched": 59,
-    "tickers_with_any_mentions": 2,
+    "total_posts_fetched": 63,
+    "tickers_with_any_mentions": 5,
     "allaaktier_hot_count": 50,
     "twitter_mentions_count": 0
   }
