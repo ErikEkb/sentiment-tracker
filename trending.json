@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:51:10.812986+00:00",
+  "generated_at": "2026-12-19T16:42:18.184655+00:00",
   "subreddits": [
     "aktier",
     "investingsweden",
@@ -15,8 +15,8 @@
     {
       "ticker": "OREXO",
       "company_name": "Orexo",
-      "trend7d": 10.25,
-      "discord_members": 475,
+      "trend7d": 10.52,
+      "discord_members": 478,
       "facebook_members": 503,
       "market_cap": 186811846.0,
       "owner_count": 827,
@@ -55,8 +55,8 @@
     {
       "ticker": "BIOINVENT-INTERNATIONAL",
       "company_name": "BioInvent International",
-      "trend7d": 3.95,
-      "discord_members": 711,
+      "trend7d": 4.0,
+      "discord_members": 712,
       "facebook_members": 19,
       "market_cap": 750169727.0,
       "owner_count": 1473,
@@ -73,6 +73,16 @@
       "detail_url": "https://allaaktier.se/bolag/yubico"
     },
     {
+      "ticker": "HANSA-BIOPHARMA",
+      "company_name": "Hansa Biopharma",
+      "trend7d": 1.99,
+      "discord_members": 1388,
+      "facebook_members": 2135,
+      "market_cap": 3343939475.0,
+      "owner_count": 3844,
+      "detail_url": "https://allaaktier.se/bolag/hansa-biopharma"
+    },
+    {
       "ticker": "ACCONEER",
       "company_name": "Acconeer",
       "trend7d": 1.94,
@@ -81,16 +91,6 @@
       "market_cap": 1044661819.0,
       "owner_count": 1267,
       "detail_url": "https://allaaktier.se/bolag/acconeer"
-    },
-    {
-      "ticker": "HANSA-BIOPHARMA",
-      "company_name": "Hansa Biopharma",
-      "trend7d": 1.72,
-      "discord_members": 1377,
-      "facebook_members": 2135,
-      "market_cap": 3343939475.0,
-      "owner_count": 3844,
-      "detail_url": "https://allaaktier.se/bolag/hansa-biopharma"
     },
     {
       "ticker": "IMMUNOVIA",
@@ -413,6 +413,16 @@
       "detail_url": "https://allaaktier.se/bolag/bonesupport"
     },
     {
+      "ticker": "W5-SOLUTIONS",
+      "company_name": "W5 Solutions",
+      "trend7d": 0.18,
+      "discord_members": 171,
+      "facebook_members": null,
+      "market_cap": 770559000.0,
+      "owner_count": 3005,
+      "detail_url": "https://allaaktier.se/bolag/w5-solutions"
+    },
+    {
       "ticker": "UNIBAP",
       "company_name": "Unibap",
       "trend7d": 0.18,
@@ -461,16 +471,6 @@
       "market_cap": 1267770451115.0,
       "owner_count": 18298,
       "detail_url": "https://allaaktier.se/bolag/investor"
-    },
-    {
-      "ticker": "VICORE-PHARMA",
-      "company_name": "Vicore Pharma",
-      "trend7d": 0.14,
-      "discord_members": 1152,
-      "facebook_members": 289,
-      "market_cap": 3071612871.0,
-      "owner_count": 2230,
-      "detail_url": "https://allaaktier.se/bolag/vicore-pharma"
     },
     {
       "ticker": "SAFESTATE",
@@ -570,8 +570,8 @@
     }
   ],
   "stats": {
-    "total_posts_fetched": 83,
-    "tickers_with_any_mentions": 4,
+    "total_posts_fetched": 86,
+    "tickers_with_any_mentions": 3,
     "allaaktier_hot_count": 50,
     "twitter_mentions_count": 0
   }
