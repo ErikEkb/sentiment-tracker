@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:38:13.774878+00:00",
+  "generated_at": "2026-12-20T15:58:48.908849+00:00",
   "subreddits": [
     "aktier",
     "investingsweden",
@@ -45,8 +45,8 @@
     {
       "ticker": "BIOINVENT-INTERNATIONAL",
       "company_name": "BioInvent International",
-      "trend7d": 3.83,
-      "discord_members": 712,
+      "trend7d": 3.88,
+      "discord_members": 713,
       "facebook_members": 19,
       "market_cap": 750169727.0,
       "owner_count": 1473,
@@ -65,8 +65,8 @@
     {
       "ticker": "HANSA-BIOPHARMA",
       "company_name": "Hansa Biopharma",
-      "trend7d": 2.01,
-      "discord_members": 1392,
+      "trend7d": 2.06,
+      "discord_members": 1394,
       "facebook_members": 2135,
       "market_cap": 3343939475.0,
       "owner_count": 3844,
@@ -163,6 +163,26 @@
       "detail_url": "https://allaaktier.se/bolag/byhmgard"
     },
     {
+      "ticker": "OVZON",
+      "company_name": "Ovzon",
+      "trend7d": 0.77,
+      "discord_members": 529,
+      "facebook_members": null,
+      "market_cap": 4377247172.0,
+      "owner_count": 3629,
+      "detail_url": "https://allaaktier.se/bolag/ovzon"
+    },
+    {
+      "ticker": "TENEO-AI",
+      "company_name": "Teneo AI",
+      "trend7d": 0.74,
+      "discord_members": 241,
+      "facebook_members": 223,
+      "market_cap": 45882190.0,
+      "owner_count": 900,
+      "detail_url": "https://allaaktier.se/bolag/teneo-ai"
+    },
+    {
       "ticker": "SAFE-AT-SEA",
       "company_name": "Safe at Sea",
       "trend7d": 0.72,
@@ -181,16 +201,6 @@
       "market_cap": 338513199.0,
       "owner_count": 1058,
       "detail_url": "https://allaaktier.se/bolag/freemelt"
-    },
-    {
-      "ticker": "OVZON",
-      "company_name": "Ovzon",
-      "trend7d": 0.71,
-      "discord_members": 528,
-      "facebook_members": null,
-      "market_cap": 4377247172.0,
-      "owner_count": 3629,
-      "detail_url": "https://allaaktier.se/bolag/ovzon"
     },
     {
       "ticker": "ARGO-DEFENCE",
@@ -221,16 +231,6 @@
       "market_cap": 100548560.0,
       "owner_count": 293,
       "detail_url": "https://allaaktier.se/bolag/ai-revenue-assistant-software"
-    },
-    {
-      "ticker": "TENEO-AI",
-      "company_name": "Teneo AI",
-      "trend7d": 0.6,
-      "discord_members": 240,
-      "facebook_members": 223,
-      "market_cap": 45882190.0,
-      "owner_count": 900,
-      "detail_url": "https://allaaktier.se/bolag/teneo-ai"
     },
     {
       "ticker": "CAMURUS",
@@ -556,21 +556,21 @@
       "company_name": "Valuno Group",
       "sector": "Discovered",
       "discovered": true,
-      "mentions": 6,
-      "velocity_mentions_per_day": 2.0,
-      "avg_sentiment": 0.389,
+      "mentions": 3,
+      "velocity_mentions_per_day": 1.0,
+      "avg_sentiment": 0.111,
       "avg_upvote_ratio": 0.5,
-      "label": "bullish",
-      "trending_score": 2.333,
+      "label": "neutral",
+      "trending_score": 0.333,
       "sample_posts": [
-        "https://www.flashback.org/sp96628225",
-        "https://www.flashback.org/sp96628395",
-        "https://www.flashback.org/sp96629059"
+        "https://www.flashback.org/sp96632328",
+        "https://www.flashback.org/sp96634016",
+        "https://www.flashback.org/sp96634383"
       ]
     }
   ],
   "stats": {
-    "total_posts_fetched": 89,
+    "total_posts_fetched": 97,
     "tickers_with_any_mentions": 3,
     "allaaktier_hot_count": 50,
     "twitter_mentions_count": 0
