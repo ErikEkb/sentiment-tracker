@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:55:56.601563+00:00",
+  "generated_at": "2026-12-20T23:12:20.576270+00:00",
   "subreddits": [
     "aktier",
     "investingsweden",
@@ -17,37 +17,20 @@
   "min_mentions": 2,
   "trending": [
     {
-      "ticker": "NVDA",
-      "company_name": "NVIDIA Corporation",
-      "sector": "Information Technology",
-      "discovered": false,
-      "mentions": 9,
-      "velocity_mentions_per_day": 3.0,
-      "avg_sentiment": 0.778,
-      "avg_upvote_ratio": 0.5,
-      "label": "bullish",
-      "trending_score": 7.0,
-      "sample_posts": [
-        "https://www.flashback.org/sp96631845",
-        "https://www.flashback.org/sp96631905",
-        "https://www.flashback.org/sp96632492"
-      ]
-    },
-    {
       "ticker": "VALUNO",
       "company_name": "Valuno Group",
       "sector": "Discovered",
       "discovered": true,
-      "mentions": 3,
-      "velocity_mentions_per_day": 1.0,
-      "avg_sentiment": 0.111,
+      "mentions": 4,
+      "velocity_mentions_per_day": 1.33,
+      "avg_sentiment": 0.333,
       "avg_upvote_ratio": 0.5,
-      "label": "neutral",
-      "trending_score": 0.333,
+      "label": "bullish",
+      "trending_score": 1.333,
       "sample_posts": [
-        "https://www.flashback.org/sp96632328",
         "https://www.flashback.org/sp96634016",
-        "https://www.flashback.org/sp96634383"
+        "https://www.flashback.org/sp96634383",
+        "https://www.flashback.org/sp96640284"
       ]
     },
     {
@@ -55,22 +38,22 @@
       "company_name": "MicroStrategy Inc.",
       "sector": "Information Technology",
       "discovered": false,
-      "mentions": 4,
-      "velocity_mentions_per_day": 1.33,
-      "avg_sentiment": 0.083,
+      "mentions": 3,
+      "velocity_mentions_per_day": 1.0,
+      "avg_sentiment": 0.111,
       "avg_upvote_ratio": 0.5,
       "label": "neutral",
       "trending_score": 0.333,
       "sample_posts": [
-        "https://www.flashback.org/sp96632092",
         "https://www.flashback.org/sp96633329",
-        "https://www.flashback.org/sp96635781"
+        "https://www.flashback.org/sp96635781",
+        "https://www.flashback.org/sp96635820"
       ]
     }
   ],
   "stats": {
-    "total_posts_fetched": 75,
-    "tickers_with_any_mentions": 3,
+    "total_posts_fetched": 68,
+    "tickers_with_any_mentions": 2,
     "allaaktier_hot_count": 0,
     "twitter_mentions_count": 0
   }
