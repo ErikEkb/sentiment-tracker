@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:40:53.297054+00:00",
+  "generated_at": "2026-12-21T12:44:01.907170+00:00",
   "subreddits": [
     "aktier",
     "investingsweden",
@@ -11,7 +11,508 @@
   "placera_companies": [],
   "flashback_forum": "https://www.flashback.org/f487-aktier-60504",
   "allaaktier_source": "https://allaaktier.se/",
-  "allaaktier_hot": [],
+  "allaaktier_hot": [
+    {
+      "ticker": "OREXO",
+      "company_name": "Orexo",
+      "trend7d": 10.02,
+      "discord_members": 489,
+      "facebook_members": 503,
+      "market_cap": 189115006.0,
+      "owner_count": 841,
+      "detail_url": "https://allaaktier.se/bolag/orexo"
+    },
+    {
+      "ticker": "S2MEDICAL",
+      "company_name": "S2Medical",
+      "trend7d": 4.52,
+      "discord_members": 116,
+      "facebook_members": null,
+      "market_cap": 13148236.0,
+      "owner_count": 481,
+      "detail_url": "https://allaaktier.se/bolag/s2medical"
+    },
+    {
+      "ticker": "BIOINVENT-INTERNATIONAL",
+      "company_name": "BioInvent International",
+      "trend7d": 4.36,
+      "discord_members": 715,
+      "facebook_members": 19,
+      "market_cap": 852824532.0,
+      "owner_count": 1487,
+      "detail_url": "https://allaaktier.se/bolag/bioinvent-international"
+    },
+    {
+      "ticker": "ACUCORT",
+      "company_name": "AcuCort",
+      "trend7d": 2.63,
+      "discord_members": 126,
+      "facebook_members": null,
+      "market_cap": 101591117.0,
+      "owner_count": 363,
+      "detail_url": "https://allaaktier.se/bolag/acucort"
+    },
+    {
+      "ticker": "HANSA-BIOPHARMA",
+      "company_name": "Hansa Biopharma",
+      "trend7d": 2.47,
+      "discord_members": 1407,
+      "facebook_members": 2135,
+      "market_cap": 3091566684.0,
+      "owner_count": 3863,
+      "detail_url": "https://allaaktier.se/bolag/hansa-biopharma"
+    },
+    {
+      "ticker": "GRANGEX",
+      "company_name": "GRANGEX",
+      "trend7d": 2.03,
+      "discord_members": 1020,
+      "facebook_members": 305,
+      "market_cap": 227089653.0,
+      "owner_count": 1207,
+      "detail_url": "https://allaaktier.se/bolag/grangex"
+    },
+    {
+      "ticker": "YUBICO",
+      "company_name": "Yubico",
+      "trend7d": 1.67,
+      "discord_members": 220,
+      "facebook_members": null,
+      "market_cap": 24609548157.0,
+      "owner_count": 3388,
+      "detail_url": "https://allaaktier.se/bolag/yubico"
+    },
+    {
+      "ticker": "FLERIE",
+      "company_name": "Flerie",
+      "trend7d": 1.65,
+      "discord_members": 285,
+      "facebook_members": null,
+      "market_cap": 1224299623.0,
+      "owner_count": 1827,
+      "detail_url": "https://allaaktier.se/bolag/flerie"
+    },
+    {
+      "ticker": "SAFE-AT-SEA",
+      "company_name": "Safe at Sea",
+      "trend7d": 1.48,
+      "discord_members": 57,
+      "facebook_members": null,
+      "market_cap": 35625841.0,
+      "owner_count": 155,
+      "detail_url": "https://allaaktier.se/bolag/safe-at-sea"
+    },
+    {
+      "ticker": "TENEO-AI",
+      "company_name": "Teneo AI",
+      "trend7d": 1.2,
+      "discord_members": 242,
+      "facebook_members": 223,
+      "market_cap": 37082866.0,
+      "owner_count": 908,
+      "detail_url": "https://allaaktier.se/bolag/teneo-ai"
+    },
+    {
+      "ticker": "XSPRAY-PHARMA",
+      "company_name": "Xspray Pharma",
+      "trend7d": 1.08,
+      "discord_members": 496,
+      "facebook_members": 800,
+      "market_cap": 435489958.0,
+      "owner_count": 950,
+      "detail_url": "https://allaaktier.se/bolag/xspray-pharma"
+    },
+    {
+      "ticker": "CLOETTA",
+      "company_name": "Cloetta",
+      "trend7d": 1.04,
+      "discord_members": 49,
+      "facebook_members": null,
+      "market_cap": 18543789961.0,
+      "owner_count": 5585,
+      "detail_url": "https://allaaktier.se/bolag/cloetta"
+    },
+    {
+      "ticker": "FREEMELT",
+      "company_name": "Freemelt",
+      "trend7d": 0.95,
+      "discord_members": 599,
+      "facebook_members": 52,
+      "market_cap": 328266723.0,
+      "owner_count": 1069,
+      "detail_url": "https://allaaktier.se/bolag/freemelt"
+    },
+    {
+      "ticker": "PRECISE-BIOMETRICS",
+      "company_name": "Precise Biometrics",
+      "trend7d": 0.94,
+      "discord_members": 150,
+      "facebook_members": 540,
+      "market_cap": 131726057.0,
+      "owner_count": 4140,
+      "detail_url": "https://allaaktier.se/bolag/precise-biometrics"
+    },
+    {
+      "ticker": "ACCONEER",
+      "company_name": "Acconeer",
+      "trend7d": 0.94,
+      "discord_members": 1062,
+      "facebook_members": 1461,
+      "market_cap": 1030956343.0,
+      "owner_count": 1269,
+      "detail_url": "https://allaaktier.se/bolag/acconeer"
+    },
+    {
+      "ticker": "MUNTERS-GROUP",
+      "company_name": "Munters Group",
+      "trend7d": 0.62,
+      "discord_members": 73,
+      "facebook_members": null,
+      "market_cap": 25067817330.0,
+      "owner_count": 4692,
+      "detail_url": "https://allaaktier.se/bolag/munters-group"
+    },
+    {
+      "ticker": "OVZON",
+      "company_name": "Ovzon",
+      "trend7d": 0.59,
+      "discord_members": 527,
+      "facebook_members": null,
+      "market_cap": 4343558764.0,
+      "owner_count": 3673,
+      "detail_url": "https://allaaktier.se/bolag/ovzon"
+    },
+    {
+      "ticker": "ARGO-DEFENCE",
+      "company_name": "Argo Defence",
+      "trend7d": 0.51,
+      "discord_members": 147,
+      "facebook_members": null,
+      "market_cap": 219020760.0,
+      "owner_count": 854,
+      "detail_url": "https://allaaktier.se/bolag/argo-defence"
+    },
+    {
+      "ticker": "BYHMGARD",
+      "company_name": "Byhmgard",
+      "trend7d": 0.51,
+      "discord_members": 91,
+      "facebook_members": 614,
+      "market_cap": 217843468.0,
+      "owner_count": 400,
+      "detail_url": "https://allaaktier.se/bolag/byhmgard"
+    },
+    {
+      "ticker": "DISTRICT-METALS-CORP",
+      "company_name": "District Metals Corp",
+      "trend7d": 0.48,
+      "discord_members": 538,
+      "facebook_members": null,
+      "market_cap": 477403970.0,
+      "owner_count": 476,
+      "detail_url": "https://allaaktier.se/bolag/district-metals-corp"
+    },
+    {
+      "ticker": "DLABORATORY-SWEDEN",
+      "company_name": "Dlaboratory Sweden",
+      "trend7d": 0.47,
+      "discord_members": 160,
+      "facebook_members": null,
+      "market_cap": 113727022.0,
+      "owner_count": 224,
+      "detail_url": "https://allaaktier.se/bolag/dlaboratory-sweden"
+    },
+    {
+      "ticker": "OODA-AI",
+      "company_name": "OODA AI",
+      "trend7d": 0.41,
+      "discord_members": 288,
+      "facebook_members": null,
+      "market_cap": 43966783.0,
+      "owner_count": 229,
+      "detail_url": "https://allaaktier.se/bolag/ooda-ai"
+    },
+    {
+      "ticker": "DEVYSER-DIAGNOSTICS",
+      "company_name": "Devyser Diagnostics",
+      "trend7d": 0.36,
+      "discord_members": 140,
+      "facebook_members": null,
+      "market_cap": 1097837390.0,
+      "owner_count": 570,
+      "detail_url": "https://allaaktier.se/bolag/devyser-diagnostics"
+    },
+    {
+      "ticker": "MRESELL",
+      "company_name": "mResell",
+      "trend7d": 0.36,
+      "discord_members": 149,
+      "facebook_members": null,
+      "market_cap": 141323752.0,
+      "owner_count": 806,
+      "detail_url": "https://allaaktier.se/bolag/mresell"
+    },
+    {
+      "ticker": "CAMURUS",
+      "company_name": "Camurus",
+      "trend7d": 0.35,
+      "discord_members": 240,
+      "facebook_members": null,
+      "market_cap": 47994738320.0,
+      "owner_count": 2701,
+      "detail_url": "https://allaaktier.se/bolag/camurus"
+    },
+    {
+      "ticker": "AI-REVENUE-ASSISTANT-SOFTWARE",
+      "company_name": "AI Revenue Assistant Software",
+      "trend7d": 0.33,
+      "discord_members": 170,
+      "facebook_members": null,
+      "market_cap": 100122507.0,
+      "owner_count": 292,
+      "detail_url": "https://allaaktier.se/bolag/ai-revenue-assistant-software"
+    },
+    {
+      "ticker": "EATGOOD",
+      "company_name": "EatGood",
+      "trend7d": 0.31,
+      "discord_members": 75,
+      "facebook_members": null,
+      "market_cap": 10042499.0,
+      "owner_count": 217,
+      "detail_url": "https://allaaktier.se/bolag/eatgood"
+    },
+    {
+      "ticker": "VAXXA",
+      "company_name": "Vaxxa",
+      "trend7d": 0.28,
+      "discord_members": 110,
+      "facebook_members": null,
+      "market_cap": 11709184.0,
+      "owner_count": 267,
+      "detail_url": "https://allaaktier.se/bolag/vaxxa"
+    },
+    {
+      "ticker": "REALFICTION",
+      "company_name": "Realfiction",
+      "trend7d": 0.26,
+      "discord_members": 998,
+      "facebook_members": 796,
+      "market_cap": 7043231.0,
+      "owner_count": 387,
+      "detail_url": "https://allaaktier.se/bolag/realfiction"
+    },
+    {
+      "ticker": "CHARGEPANEL",
+      "company_name": "ChargePanel",
+      "trend7d": 0.25,
+      "discord_members": 46,
+      "facebook_members": null,
+      "market_cap": 113711474.0,
+      "owner_count": 360,
+      "detail_url": "https://allaaktier.se/bolag/chargepanel"
+    },
+    {
+      "ticker": "KLIMATOR",
+      "company_name": "Klimator",
+      "trend7d": 0.2,
+      "discord_members": 35,
+      "facebook_members": null,
+      "market_cap": 133581838.0,
+      "owner_count": 135,
+      "detail_url": "https://allaaktier.se/bolag/klimator"
+    },
+    {
+      "ticker": "VIBROSENSE-DYNAMICS",
+      "company_name": "VibroSense Dynamics",
+      "trend7d": 0.18,
+      "discord_members": 214,
+      "facebook_members": 578,
+      "market_cap": 17532356.0,
+      "owner_count": 219,
+      "detail_url": "https://allaaktier.se/bolag/vibrosense-dynamics"
+    },
+    {
+      "ticker": "ATLAS-COPCO",
+      "company_name": "Atlas Copco",
+      "trend7d": 0.17,
+      "discord_members": 100,
+      "facebook_members": null,
+      "market_cap": 920684384806.0,
+      "owner_count": 17555,
+      "detail_url": "https://allaaktier.se/bolag/atlas-copco"
+    },
+    {
+      "ticker": "MILDEF-GROUP",
+      "company_name": "Mildef Group",
+      "trend7d": 0.16,
+      "discord_members": 463,
+      "facebook_members": null,
+      "market_cap": 13592647208.0,
+      "owner_count": 7819,
+      "detail_url": "https://allaaktier.se/bolag/mildef-group"
+    },
+    {
+      "ticker": "KEO-CAPITAL",
+      "company_name": "Keo Capital",
+      "trend7d": 0.14,
+      "discord_members": 577,
+      "facebook_members": null,
+      "market_cap": 1714146132.0,
+      "owner_count": 1719,
+      "detail_url": "https://allaaktier.se/bolag/keo-capital"
+    },
+    {
+      "ticker": "NEXAM-CHEMICAL",
+      "company_name": "Nexam Chemical",
+      "trend7d": 0.14,
+      "discord_members": 162,
+      "facebook_members": null,
+      "market_cap": 228936465.0,
+      "owner_count": 652,
+      "detail_url": "https://allaaktier.se/bolag/nexam-chemical"
+    },
+    {
+      "ticker": "ENORAMA-PHARMA",
+      "company_name": "Enorama Pharma",
+      "trend7d": 0.14,
+      "discord_members": 42,
+      "facebook_members": 707,
+      "market_cap": 34907503.0,
+      "owner_count": 191,
+      "detail_url": "https://allaaktier.se/bolag/enorama-pharma"
+    },
+    {
+      "ticker": "SCANDINAVIAN-REAL-HEART",
+      "company_name": "Scandinavian Real Heart",
+      "trend7d": 0.13,
+      "discord_members": 436,
+      "facebook_members": 568,
+      "market_cap": 100698894.0,
+      "owner_count": 418,
+      "detail_url": "https://allaaktier.se/bolag/scandinavian-real-heart"
+    },
+    {
+      "ticker": "HAMLET-BIOPHARMA",
+      "company_name": "Hamlet BioPharma",
+      "trend7d": 0.13,
+      "discord_members": 591,
+      "facebook_members": 679,
+      "market_cap": 895179460.0,
+      "owner_count": 1110,
+      "detail_url": "https://allaaktier.se/bolag/hamlet-biopharma"
+    },
+    {
+      "ticker": "DELLIA",
+      "company_name": "Dellia",
+      "trend7d": 0.11,
+      "discord_members": 45,
+      "facebook_members": null,
+      "market_cap": 733562579.91,
+      "owner_count": 1290,
+      "detail_url": "https://allaaktier.se/bolag/dellia"
+    },
+    {
+      "ticker": "KINNEVIK",
+      "company_name": "Kinnevik",
+      "trend7d": 0.09,
+      "discord_members": 154,
+      "facebook_members": null,
+      "market_cap": 21659316012.0,
+      "owner_count": 13517,
+      "detail_url": "https://allaaktier.se/bolag/kinnevik"
+    },
+    {
+      "ticker": "KONTIGO-CARE",
+      "company_name": "Kontigo Care",
+      "trend7d": 0.08,
+      "discord_members": 41,
+      "facebook_members": null,
+      "market_cap": 43182996.0,
+      "owner_count": 179,
+      "detail_url": "https://allaaktier.se/bolag/kontigo-care"
+    },
+    {
+      "ticker": "ZENERGY",
+      "company_name": "Zenergy",
+      "trend7d": 0.08,
+      "discord_members": 56,
+      "facebook_members": null,
+      "market_cap": 17081599.0,
+      "owner_count": 419,
+      "detail_url": "https://allaaktier.se/bolag/zenergy"
+    },
+    {
+      "ticker": "APR-TECHNOLOGIES",
+      "company_name": "APR Technologies",
+      "trend7d": 0.08,
+      "discord_members": 209,
+      "facebook_members": null,
+      "market_cap": 528144338.0,
+      "owner_count": 182,
+      "detail_url": "https://allaaktier.se/bolag/apr-technologies"
+    },
+    {
+      "ticker": "LUMITO",
+      "company_name": "Lumito",
+      "trend7d": 0.08,
+      "discord_members": 268,
+      "facebook_members": 3443,
+      "market_cap": 14268942.0,
+      "owner_count": 759,
+      "detail_url": "https://allaaktier.se/bolag/lumito"
+    },
+    {
+      "ticker": "CLEMONDO",
+      "company_name": "Clemondo",
+      "trend7d": 0.08,
+      "discord_members": 61,
+      "facebook_members": 3711,
+      "market_cap": 78372814.0,
+      "owner_count": 311,
+      "detail_url": "https://allaaktier.se/bolag/clemondo"
+    },
+    {
+      "ticker": "LEADING-EDGE-MATERIALS",
+      "company_name": "Leading Edge Materials",
+      "trend7d": 0.07,
+      "discord_members": 644,
+      "facebook_members": null,
+      "market_cap": 226507140.0,
+      "owner_count": 549,
+      "detail_url": "https://allaaktier.se/bolag/leading-edge-materials"
+    },
+    {
+      "ticker": "WAYSTREAM",
+      "company_name": "Waystream",
+      "trend7d": 0.07,
+      "discord_members": 92,
+      "facebook_members": null,
+      "market_cap": 328844062.0,
+      "owner_count": 363,
+      "detail_url": "https://allaaktier.se/bolag/waystream"
+    },
+    {
+      "ticker": "NYAB",
+      "company_name": "NYAB",
+      "trend7d": 0.06,
+      "discord_members": 210,
+      "facebook_members": null,
+      "market_cap": 5433006721.0,
+      "owner_count": 1998,
+      "detail_url": "https://allaaktier.se/bolag/nyab"
+    },
+    {
+      "ticker": "ORTELIUS-INTERNATIONAL",
+      "company_name": "Ortelius International",
+      "trend7d": 0.05,
+      "discord_members": 205,
+      "facebook_members": 78,
+      "market_cap": 4768902.0,
+      "owner_count": 613,
+      "detail_url": "https://allaaktier.se/bolag/ortelius-international"
+    }
+  ],
   "twitter_mentions": 0,
   "window_hours": 72,
   "min_mentions": 2,
@@ -21,40 +522,22 @@
       "company_name": "Valuno Group",
       "sector": "Discovered",
       "discovered": true,
-      "mentions": 4,
-      "velocity_mentions_per_day": 1.33,
-      "avg_sentiment": 0.333,
+      "mentions": 2,
+      "velocity_mentions_per_day": 0.67,
+      "avg_sentiment": 0.5,
       "avg_upvote_ratio": 0.5,
       "label": "bullish",
-      "trending_score": 1.333,
+      "trending_score": 1.0,
       "sample_posts": [
-        "https://www.flashback.org/sp96634016",
-        "https://www.flashback.org/sp96634383",
-        "https://www.flashback.org/sp96640284"
-      ]
-    },
-    {
-      "ticker": "MSTR",
-      "company_name": "MicroStrategy Inc.",
-      "sector": "Information Technology",
-      "discovered": false,
-      "mentions": 3,
-      "velocity_mentions_per_day": 1.0,
-      "avg_sentiment": 0.111,
-      "avg_upvote_ratio": 0.5,
-      "label": "neutral",
-      "trending_score": 0.333,
-      "sample_posts": [
-        "https://www.flashback.org/sp96633329",
-        "https://www.flashback.org/sp96635781",
-        "https://www.flashback.org/sp96635820"
+        "https://www.flashback.org/sp96640284",
+        "https://www.flashback.org/sp96640830"
       ]
     }
   ],
   "stats": {
-    "total_posts_fetched": 70,
-    "tickers_with_any_mentions": 2,
-    "allaaktier_hot_count": 0,
+    "total_posts_fetched": 69,
+    "tickers_with_any_mentions": 1,
+    "allaaktier_hot_count": 50,
     "twitter_mentions_count": 0
   }
 }
