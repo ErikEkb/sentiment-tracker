@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:19:28.814601+00:00",
+  "generated_at": "2026-12-23T19:49:45.710394+00:00",
   "subreddits": [
     "aktier",
     "investingsweden",
@@ -25,8 +25,8 @@
     {
       "ticker": "OREXO",
       "company_name": "Orexo",
-      "trend7d": 4.93,
-      "discord_members": 498,
+      "trend7d": 5.08,
+      "discord_members": 500,
       "facebook_members": 503,
       "market_cap": 191929979.0,
       "owner_count": 851,
@@ -35,8 +35,8 @@
     {
       "ticker": "MEDIVIR",
       "company_name": "Medivir",
-      "trend7d": 4.09,
-      "discord_members": 516,
+      "trend7d": 4.16,
+      "discord_members": 517,
       "facebook_members": null,
       "market_cap": 1453450390.0,
       "owner_count": 1264,
@@ -133,16 +133,6 @@
       "detail_url": "https://allaaktier.se/bolag/teneo-ai"
     },
     {
-      "ticker": "HANSA-BIOPHARMA",
-      "company_name": "Hansa Biopharma",
-      "trend7d": 0.96,
-      "discord_members": 1401,
-      "facebook_members": 2135,
-      "market_cap": 3067143511.0,
-      "owner_count": 3818,
-      "detail_url": "https://allaaktier.se/bolag/hansa-biopharma"
-    },
-    {
       "ticker": "W5-SOLUTIONS",
       "company_name": "W5 Solutions",
       "trend7d": 0.94,
@@ -151,6 +141,16 @@
       "market_cap": 952955470.0,
       "owner_count": 3030,
       "detail_url": "https://allaaktier.se/bolag/w5-solutions"
+    },
+    {
+      "ticker": "HANSA-BIOPHARMA",
+      "company_name": "Hansa Biopharma",
+      "trend7d": 0.94,
+      "discord_members": 1400,
+      "facebook_members": 2135,
+      "market_cap": 3067143511.0,
+      "owner_count": 3818,
+      "detail_url": "https://allaaktier.se/bolag/hansa-biopharma"
     },
     {
       "ticker": "FREJA-EID",
@@ -203,6 +203,16 @@
       "detail_url": "https://allaaktier.se/bolag/district-metals-corp"
     },
     {
+      "ticker": "VICORE-PHARMA",
+      "company_name": "Vicore Pharma",
+      "trend7d": 0.65,
+      "discord_members": 1167,
+      "facebook_members": 289,
+      "market_cap": 3178696623.0,
+      "owner_count": 2239,
+      "detail_url": "https://allaaktier.se/bolag/vicore-pharma"
+    },
+    {
       "ticker": "OVZON",
       "company_name": "Ovzon",
       "trend7d": 0.62,
@@ -213,34 +223,14 @@
       "detail_url": "https://allaaktier.se/bolag/ovzon"
     },
     {
-      "ticker": "VICORE-PHARMA",
-      "company_name": "Vicore Pharma",
-      "trend7d": 0.62,
-      "discord_members": 1166,
-      "facebook_members": 289,
-      "market_cap": 3178696623.0,
-      "owner_count": 2239,
-      "detail_url": "https://allaaktier.se/bolag/vicore-pharma"
-    },
-    {
-      "ticker": "GRUVAKTIEBOLAGET-VISCARIA",
-      "company_name": "Gruvaktiebolaget Viscaria",
-      "trend7d": 0.54,
-      "discord_members": 1239,
-      "facebook_members": 3706,
-      "market_cap": 6060431406.0,
-      "owner_count": 4040,
-      "detail_url": "https://allaaktier.se/bolag/gruvaktiebolaget-viscaria"
-    },
-    {
-      "ticker": "ALZINOVA",
-      "company_name": "Alzinova",
-      "trend7d": 0.52,
-      "discord_members": 628,
+      "ticker": "MRESELL",
+      "company_name": "mResell",
+      "trend7d": 0.55,
+      "discord_members": 150,
       "facebook_members": null,
-      "market_cap": 106828084.0,
-      "owner_count": 939,
-      "detail_url": "https://allaaktier.se/bolag/alzinova"
+      "market_cap": 137958901.0,
+      "owner_count": 804,
+      "detail_url": "https://allaaktier.se/bolag/mresell"
     },
     {
       "ticker": "ACCONEER",
@@ -253,6 +243,16 @@
       "detail_url": "https://allaaktier.se/bolag/acconeer"
     },
     {
+      "ticker": "GRUVAKTIEBOLAGET-VISCARIA",
+      "company_name": "Gruvaktiebolaget Viscaria",
+      "trend7d": 0.52,
+      "discord_members": 1238,
+      "facebook_members": 3706,
+      "market_cap": 6060431406.0,
+      "owner_count": 4040,
+      "detail_url": "https://allaaktier.se/bolag/gruvaktiebolaget-viscaria"
+    },
+    {
       "ticker": "EATGOOD",
       "company_name": "EatGood",
       "trend7d": 0.51,
@@ -261,6 +261,16 @@
       "market_cap": 7679558.0,
       "owner_count": 217,
       "detail_url": "https://allaaktier.se/bolag/eatgood"
+    },
+    {
+      "ticker": "ALZINOVA",
+      "company_name": "Alzinova",
+      "trend7d": 0.47,
+      "discord_members": 627,
+      "facebook_members": null,
+      "market_cap": 106828084.0,
+      "owner_count": 939,
+      "detail_url": "https://allaaktier.se/bolag/alzinova"
     },
     {
       "ticker": "ELICERA-THERAPEUTICS",
@@ -273,6 +283,16 @@
       "detail_url": "https://allaaktier.se/bolag/elicera-therapeutics"
     },
     {
+      "ticker": "SIVERS-SEMICONDUCTORS",
+      "company_name": "Sivers Semiconductors",
+      "trend7d": 0.42,
+      "discord_members": 2473,
+      "facebook_members": 2874,
+      "market_cap": 4776753045.0,
+      "owner_count": 5794,
+      "detail_url": "https://allaaktier.se/bolag/sivers-semiconductors"
+    },
+    {
       "ticker": "CYCLEZYME",
       "company_name": "Cyclezyme",
       "trend7d": 0.41,
@@ -283,24 +303,24 @@
       "detail_url": "https://allaaktier.se/bolag/cyclezyme"
     },
     {
-      "ticker": "SIVERS-SEMICONDUCTORS",
-      "company_name": "Sivers Semiconductors",
-      "trend7d": 0.41,
-      "discord_members": 2472,
-      "facebook_members": 2874,
-      "market_cap": 4776753045.0,
-      "owner_count": 5794,
-      "detail_url": "https://allaaktier.se/bolag/sivers-semiconductors"
+      "ticker": "OBDUCAT",
+      "company_name": "Obducat",
+      "trend7d": 0.33,
+      "discord_members": 737,
+      "facebook_members": null,
+      "market_cap": 421129241.0,
+      "owner_count": 1501,
+      "detail_url": "https://allaaktier.se/bolag/obducat"
     },
     {
-      "ticker": "MRESELL",
-      "company_name": "mResell",
+      "ticker": "ADVENICA",
+      "company_name": "Advenica",
       "trend7d": 0.32,
-      "discord_members": 149,
-      "facebook_members": null,
-      "market_cap": 137958901.0,
-      "owner_count": 804,
-      "detail_url": "https://allaaktier.se/bolag/mresell"
+      "discord_members": 70,
+      "facebook_members": 53,
+      "market_cap": 1057860847.0,
+      "owner_count": 659,
+      "detail_url": "https://allaaktier.se/bolag/advenica"
     },
     {
       "ticker": "FLEXQUBE",
@@ -311,16 +331,6 @@
       "market_cap": 538997268.0,
       "owner_count": 331,
       "detail_url": "https://allaaktier.se/bolag/flexqube"
-    },
-    {
-      "ticker": "OBDUCAT",
-      "company_name": "Obducat",
-      "trend7d": 0.24,
-      "discord_members": 735,
-      "facebook_members": null,
-      "market_cap": 421129241.0,
-      "owner_count": 1501,
-      "detail_url": "https://allaaktier.se/bolag/obducat"
     },
     {
       "ticker": "MILDEF-GROUP",
@@ -433,16 +443,6 @@
       "detail_url": "https://allaaktier.se/bolag/senzagen"
     },
     {
-      "ticker": "SAXLUND",
-      "company_name": "Saxlund",
-      "trend7d": 0.11,
-      "discord_members": 205,
-      "facebook_members": 1479,
-      "market_cap": 69830872.0,
-      "owner_count": 823,
-      "detail_url": "https://allaaktier.se/bolag/saxlund"
-    },
-    {
       "ticker": "PROLIGHT-DIAGNOSTICS",
       "company_name": "Prolight Diagnostics",
       "trend7d": 0.1,
@@ -518,7 +518,7 @@
   "min_mentions": 2,
   "trending": [],
   "stats": {
-    "total_posts_fetched": 60,
+    "total_posts_fetched": 62,
     "tickers_with_any_mentions": 0,
     "allaaktier_hot_count": 50,
     "twitter_mentions_count": 0
