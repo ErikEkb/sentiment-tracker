@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:42:53.760578+00:00",
+  "generated_at": "2026-12-25T13:18:05.841446+00:00",
   "subreddits": [
     "aktier",
     "investingsweden",
@@ -18,7 +18,7 @@
       "trend7d": 7.92,
       "discord_members": 38,
       "facebook_members": 722,
-      "market_cap": 4290917875.65,
+      "market_cap": 4283202953.52,
       "owner_count": 9057,
       "detail_url": "https://allaaktier.se/bolag/2020-bulkers"
     },
@@ -55,8 +55,8 @@
     {
       "ticker": "OREXO",
       "company_name": "Orexo",
-      "trend7d": 2.64,
-      "discord_members": 501,
+      "trend7d": 2.71,
+      "discord_members": 502,
       "facebook_members": 503,
       "market_cap": 187067753.0,
       "owner_count": 854,
@@ -143,6 +143,16 @@
       "detail_url": "https://allaaktier.se/bolag/freja-eid"
     },
     {
+      "ticker": "KLARNA",
+      "company_name": "Klarna",
+      "trend7d": 1.09,
+      "discord_members": 97,
+      "facebook_members": null,
+      "market_cap": 59827543423.68,
+      "owner_count": 6840,
+      "detail_url": "https://allaaktier.se/bolag/klarna"
+    },
+    {
       "ticker": "FREEMELT",
       "company_name": "Freemelt",
       "trend7d": 1.01,
@@ -183,22 +193,12 @@
       "detail_url": "https://allaaktier.se/bolag/vicore-pharma"
     },
     {
-      "ticker": "KLARNA",
-      "company_name": "Klarna",
-      "trend7d": 0.74,
-      "discord_members": 96,
-      "facebook_members": null,
-      "market_cap": 60404462636.89,
-      "owner_count": 6841,
-      "detail_url": "https://allaaktier.se/bolag/klarna"
-    },
-    {
       "ticker": "DELLIA",
       "company_name": "Dellia",
       "trend7d": 0.68,
       "discord_members": 45,
       "facebook_members": null,
-      "market_cap": 709280783.85,
+      "market_cap": 708005521.5,
       "owner_count": 1291,
       "detail_url": "https://allaaktier.se/bolag/dellia"
     },
@@ -318,7 +318,7 @@
       "trend7d": 0.31,
       "discord_members": 168,
       "facebook_members": 558,
-      "market_cap": 7112296042.62,
+      "market_cap": 7099508379.99,
       "owner_count": 13017,
       "detail_url": "https://allaaktier.se/bolag/zaptec"
     },
@@ -522,33 +522,16 @@
       "company_name": "SpaceX",
       "sector": "Discovered",
       "discovered": true,
-      "mentions": 7,
-      "velocity_mentions_per_day": 2.33,
-      "avg_sentiment": 0.571,
-      "avg_upvote_ratio": 0.5,
-      "label": "bullish",
-      "trending_score": 4.0,
-      "sample_posts": [
-        "https://www.flashback.org/sp96660291",
-        "https://www.flashback.org/sp96663238",
-        "https://www.flashback.org/sp96663256"
-      ]
-    },
-    {
-      "ticker": "VOLCAR-B",
-      "company_name": "Volvo Cars B",
-      "sector": "Consumer Discretionary",
-      "discovered": false,
       "mentions": 6,
       "velocity_mentions_per_day": 2.0,
-      "avg_sentiment": 0.472,
+      "avg_sentiment": 0.5,
       "avg_upvote_ratio": 0.5,
       "label": "bullish",
-      "trending_score": 2.833,
+      "trending_score": 3.0,
       "sample_posts": [
-        "https://www.flashback.org/sp96659417",
-        "https://www.flashback.org/sp96659478",
-        "https://www.flashback.org/sp96659630"
+        "https://www.flashback.org/sp96663238",
+        "https://www.flashback.org/sp96663256",
+        "https://www.flashback.org/sp96663311"
       ]
     },
     {
@@ -566,10 +549,26 @@
         "https://www.flashback.org/sp96667607",
         "https://www.flashback.org/sp96667772"
       ]
+    },
+    {
+      "ticker": "VOLCAR-B",
+      "company_name": "Volvo Cars B",
+      "sector": "Consumer Discretionary",
+      "discovered": false,
+      "mentions": 2,
+      "velocity_mentions_per_day": 0.67,
+      "avg_sentiment": 0.167,
+      "avg_upvote_ratio": 0.5,
+      "label": "bullish",
+      "trending_score": 0.333,
+      "sample_posts": [
+        "https://www.flashback.org/sp96668468",
+        "https://www.flashback.org/sp96669121"
+      ]
     }
   ],
   "stats": {
-    "total_posts_fetched": 76,
+    "total_posts_fetched": 81,
     "tickers_with_any_mentions": 3,
     "allaaktier_hot_count": 50,
     "twitter_mentions_count": 0
