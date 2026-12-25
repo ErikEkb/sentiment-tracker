@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:38:12.521498+00:00",
+  "generated_at": "2026-12-25T23:46:15.273056+00:00",
   "subreddits": [
     "aktier",
     "investingsweden",
@@ -93,6 +93,16 @@
       "detail_url": "https://allaaktier.se/bolag/cloetta"
     },
     {
+      "ticker": "BIOINVENT-INTERNATIONAL",
+      "company_name": "BioInvent International",
+      "trend7d": 1.63,
+      "discord_members": 724,
+      "facebook_members": 19,
+      "market_cap": 742273203.0,
+      "owner_count": 1482,
+      "detail_url": "https://allaaktier.se/bolag/bioinvent-international"
+    },
+    {
       "ticker": "ADVENICA",
       "company_name": "Advenica",
       "trend7d": 1.57,
@@ -103,14 +113,14 @@
       "detail_url": "https://allaaktier.se/bolag/advenica"
     },
     {
-      "ticker": "BIOINVENT-INTERNATIONAL",
-      "company_name": "BioInvent International",
-      "trend7d": 1.54,
-      "discord_members": 722,
-      "facebook_members": 19,
-      "market_cap": 742273203.0,
-      "owner_count": 1482,
-      "detail_url": "https://allaaktier.se/bolag/bioinvent-international"
+      "ticker": "KLARNA",
+      "company_name": "Klarna",
+      "trend7d": 1.44,
+      "discord_members": 98,
+      "facebook_members": null,
+      "market_cap": 59827543423.68,
+      "owner_count": 6840,
+      "detail_url": "https://allaaktier.se/bolag/klarna"
     },
     {
       "ticker": "GRUVAKTIEBOLAGET-VISCARIA",
@@ -141,16 +151,6 @@
       "market_cap": 697049453.0,
       "owner_count": 710,
       "detail_url": "https://allaaktier.se/bolag/freja-eid"
-    },
-    {
-      "ticker": "KLARNA",
-      "company_name": "Klarna",
-      "trend7d": 1.09,
-      "discord_members": 97,
-      "facebook_members": null,
-      "market_cap": 59827543423.68,
-      "owner_count": 6840,
-      "detail_url": "https://allaaktier.se/bolag/klarna"
     },
     {
       "ticker": "FREEMELT",
@@ -185,12 +185,22 @@
     {
       "ticker": "VICORE-PHARMA",
       "company_name": "Vicore Pharma",
-      "trend7d": 0.83,
-      "discord_members": 1170,
+      "trend7d": 0.86,
+      "discord_members": 1171,
       "facebook_members": 289,
       "market_cap": 3218148531.0,
       "owner_count": 2240,
       "detail_url": "https://allaaktier.se/bolag/vicore-pharma"
+    },
+    {
+      "ticker": "EATGOOD",
+      "company_name": "EatGood",
+      "trend7d": 0.71,
+      "discord_members": 75,
+      "facebook_members": null,
+      "market_cap": 8861029.0,
+      "owner_count": 219,
+      "detail_url": "https://allaaktier.se/bolag/eatgood"
     },
     {
       "ticker": "DELLIA",
@@ -221,6 +231,16 @@
       "market_cap": 420959375.0,
       "owner_count": 341,
       "detail_url": "https://allaaktier.se/bolag/upsales-technology"
+    },
+    {
+      "ticker": "BYHMGARD",
+      "company_name": "Byhmgard",
+      "trend7d": 0.65,
+      "discord_members": 93,
+      "facebook_members": 614,
+      "market_cap": 212941990.0,
+      "owner_count": 400,
+      "detail_url": "https://allaaktier.se/bolag/byhmgard"
     },
     {
       "ticker": "NYAB",
@@ -341,26 +361,6 @@
       "market_cap": 13988412325.0,
       "owner_count": 7829,
       "detail_url": "https://allaaktier.se/bolag/mildef-group"
-    },
-    {
-      "ticker": "BYHMGARD",
-      "company_name": "Byhmgard",
-      "trend7d": 0.28,
-      "discord_members": 92,
-      "facebook_members": 614,
-      "market_cap": 212941990.0,
-      "owner_count": 400,
-      "detail_url": "https://allaaktier.se/bolag/byhmgard"
-    },
-    {
-      "ticker": "EATGOOD",
-      "company_name": "EatGood",
-      "trend7d": 0.27,
-      "discord_members": 74,
-      "facebook_members": null,
-      "market_cap": 8861029.0,
-      "owner_count": 219,
-      "detail_url": "https://allaaktier.se/bolag/eatgood"
     },
     {
       "ticker": "ONLINE-BRANDS-NORDIC",
@@ -518,23 +518,6 @@
   "min_mentions": 2,
   "trending": [
     {
-      "ticker": "SPCX",
-      "company_name": "SpaceX",
-      "sector": "Discovered",
-      "discovered": true,
-      "mentions": 6,
-      "velocity_mentions_per_day": 2.0,
-      "avg_sentiment": 0.5,
-      "avg_upvote_ratio": 0.5,
-      "label": "bullish",
-      "trending_score": 3.0,
-      "sample_posts": [
-        "https://www.flashback.org/sp96663238",
-        "https://www.flashback.org/sp96663256",
-        "https://www.flashback.org/sp96663311"
-      ]
-    },
-    {
       "ticker": "NIBE-B",
       "company_name": "Nibe Industrier B",
       "sector": "Industrials",
@@ -568,8 +551,8 @@
     }
   ],
   "stats": {
-    "total_posts_fetched": 87,
-    "tickers_with_any_mentions": 3,
+    "total_posts_fetched": 78,
+    "tickers_with_any_mentions": 2,
     "allaaktier_hot_count": 50,
     "twitter_mentions_count": 0
   }
