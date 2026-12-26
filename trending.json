@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:56:48.359134+00:00",
+  "generated_at": "2026-12-26T21:37:13.242684+00:00",
   "subreddits": [
     "aktier",
     "investingsweden",
@@ -25,8 +25,8 @@
     {
       "ticker": "MEDIVIR",
       "company_name": "Medivir",
-      "trend7d": 7.44,
-      "discord_members": 519,
+      "trend7d": 7.51,
+      "discord_members": 520,
       "facebook_members": null,
       "market_cap": 1381404358.0,
       "owner_count": 1311,
@@ -65,8 +65,8 @@
     {
       "ticker": "OREXO",
       "company_name": "Orexo",
-      "trend7d": 2.28,
-      "discord_members": 502,
+      "trend7d": 2.35,
+      "discord_members": 503,
       "facebook_members": 503,
       "market_cap": 187067753.0,
       "owner_count": 854,
@@ -203,6 +203,16 @@
       "detail_url": "https://allaaktier.se/bolag/eatgood"
     },
     {
+      "ticker": "ELICERA-THERAPEUTICS",
+      "company_name": "Elicera Therapeutics",
+      "trend7d": 0.7,
+      "discord_members": 1010,
+      "facebook_members": 129,
+      "market_cap": 127199535.0,
+      "owner_count": 1213,
+      "detail_url": "https://allaaktier.se/bolag/elicera-therapeutics"
+    },
+    {
       "ticker": "DELLIA",
       "company_name": "Dellia",
       "trend7d": 0.68,
@@ -211,16 +221,6 @@
       "market_cap": 707710197.59,
       "owner_count": 1291,
       "detail_url": "https://allaaktier.se/bolag/dellia"
-    },
-    {
-      "ticker": "ELICERA-THERAPEUTICS",
-      "company_name": "Elicera Therapeutics",
-      "trend7d": 0.67,
-      "discord_members": 1009,
-      "facebook_members": 129,
-      "market_cap": 127199535.0,
-      "owner_count": 1213,
-      "detail_url": "https://allaaktier.se/bolag/elicera-therapeutics"
     },
     {
       "ticker": "OVZON",
@@ -263,16 +263,6 @@
       "detail_url": "https://allaaktier.se/bolag/nyab"
     },
     {
-      "ticker": "ALZINOVA",
-      "company_name": "Alzinova",
-      "trend7d": 0.55,
-      "discord_members": 626,
-      "facebook_members": null,
-      "market_cap": 110620797.0,
-      "owner_count": 938,
-      "detail_url": "https://allaaktier.se/bolag/alzinova"
-    },
-    {
       "ticker": "SIVERS-SEMICONDUCTORS",
       "company_name": "Sivers Semiconductors",
       "trend7d": 0.53,
@@ -281,6 +271,16 @@
       "market_cap": 4791022659.0,
       "owner_count": 5788,
       "detail_url": "https://allaaktier.se/bolag/sivers-semiconductors"
+    },
+    {
+      "ticker": "ALZINOVA",
+      "company_name": "Alzinova",
+      "trend7d": 0.5,
+      "discord_members": 625,
+      "facebook_members": null,
+      "market_cap": 110620797.0,
+      "owner_count": 938,
+      "detail_url": "https://allaaktier.se/bolag/alzinova"
     },
     {
       "ticker": "FLEXQUBE",
@@ -516,27 +516,10 @@
   "twitter_mentions": 0,
   "window_hours": 72,
   "min_mentions": 2,
-  "trending": [
-    {
-      "ticker": "VOLCAR-B",
-      "company_name": "Volvo Cars B",
-      "sector": "Consumer Discretionary",
-      "discovered": false,
-      "mentions": 2,
-      "velocity_mentions_per_day": 0.67,
-      "avg_sentiment": 0.167,
-      "avg_upvote_ratio": 0.5,
-      "label": "bullish",
-      "trending_score": 0.333,
-      "sample_posts": [
-        "https://www.flashback.org/sp96668468",
-        "https://www.flashback.org/sp96669121"
-      ]
-    }
-  ],
+  "trending": [],
   "stats": {
-    "total_posts_fetched": 87,
-    "tickers_with_any_mentions": 1,
+    "total_posts_fetched": 88,
+    "tickers_with_any_mentions": 0,
     "allaaktier_hot_count": 50,
     "twitter_mentions_count": 0
   }
