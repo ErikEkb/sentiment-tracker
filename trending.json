@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:46:15.273056+00:00",
+  "generated_at": "2026-12-26T05:04:42.797226+00:00",
   "subreddits": [
     "aktier",
     "investingsweden",
@@ -55,12 +55,22 @@
     {
       "ticker": "OREXO",
       "company_name": "Orexo",
-      "trend7d": 2.71,
+      "trend7d": 2.28,
       "discord_members": 502,
       "facebook_members": 503,
       "market_cap": 187067753.0,
       "owner_count": 854,
       "detail_url": "https://allaaktier.se/bolag/orexo"
+    },
+    {
+      "ticker": "ADVENICA",
+      "company_name": "Advenica",
+      "trend7d": 2.05,
+      "discord_members": 70,
+      "facebook_members": 53,
+      "market_cap": 1053462257.0,
+      "owner_count": 661,
+      "detail_url": "https://allaaktier.se/bolag/advenica"
     },
     {
       "ticker": "GRANGEX",
@@ -83,34 +93,14 @@
       "detail_url": "https://allaaktier.se/bolag/flerie"
     },
     {
-      "ticker": "CLOETTA",
-      "company_name": "Cloetta",
-      "trend7d": 1.65,
-      "discord_members": 49,
-      "facebook_members": null,
-      "market_cap": 17389312765.0,
-      "owner_count": 5649,
-      "detail_url": "https://allaaktier.se/bolag/cloetta"
-    },
-    {
       "ticker": "BIOINVENT-INTERNATIONAL",
       "company_name": "BioInvent International",
-      "trend7d": 1.63,
+      "trend7d": 1.58,
       "discord_members": 724,
       "facebook_members": 19,
       "market_cap": 742273203.0,
       "owner_count": 1482,
       "detail_url": "https://allaaktier.se/bolag/bioinvent-international"
-    },
-    {
-      "ticker": "ADVENICA",
-      "company_name": "Advenica",
-      "trend7d": 1.57,
-      "discord_members": 70,
-      "facebook_members": 53,
-      "market_cap": 1053462257.0,
-      "owner_count": 661,
-      "detail_url": "https://allaaktier.se/bolag/advenica"
     },
     {
       "ticker": "KLARNA",
@@ -163,6 +153,16 @@
       "detail_url": "https://allaaktier.se/bolag/freemelt"
     },
     {
+      "ticker": "CLOETTA",
+      "company_name": "Cloetta",
+      "trend7d": 0.96,
+      "discord_members": 49,
+      "facebook_members": null,
+      "market_cap": 17389312765.0,
+      "owner_count": 5649,
+      "detail_url": "https://allaaktier.se/bolag/cloetta"
+    },
+    {
       "ticker": "W5-SOLUTIONS",
       "company_name": "W5 Solutions",
       "trend7d": 0.93,
@@ -185,7 +185,7 @@
     {
       "ticker": "VICORE-PHARMA",
       "company_name": "Vicore Pharma",
-      "trend7d": 0.86,
+      "trend7d": 0.89,
       "discord_members": 1171,
       "facebook_members": 289,
       "market_cap": 3218148531.0,
@@ -223,6 +223,16 @@
       "detail_url": "https://allaaktier.se/bolag/elicera-therapeutics"
     },
     {
+      "ticker": "OVZON",
+      "company_name": "Ovzon",
+      "trend7d": 0.65,
+      "discord_members": 526,
+      "facebook_members": null,
+      "market_cap": 4413181474.0,
+      "owner_count": 3682,
+      "detail_url": "https://allaaktier.se/bolag/ovzon"
+    },
+    {
       "ticker": "UPSALES-TECHNOLOGY",
       "company_name": "Upsales Technology",
       "trend7d": 0.65,
@@ -253,16 +263,6 @@
       "detail_url": "https://allaaktier.se/bolag/nyab"
     },
     {
-      "ticker": "SIVERS-SEMICONDUCTORS",
-      "company_name": "Sivers Semiconductors",
-      "trend7d": 0.56,
-      "discord_members": 2472,
-      "facebook_members": 2874,
-      "market_cap": 4791022659.0,
-      "owner_count": 5788,
-      "detail_url": "https://allaaktier.se/bolag/sivers-semiconductors"
-    },
-    {
       "ticker": "ALZINOVA",
       "company_name": "Alzinova",
       "trend7d": 0.55,
@@ -273,14 +273,14 @@
       "detail_url": "https://allaaktier.se/bolag/alzinova"
     },
     {
-      "ticker": "OVZON",
-      "company_name": "Ovzon",
+      "ticker": "SIVERS-SEMICONDUCTORS",
+      "company_name": "Sivers Semiconductors",
       "trend7d": 0.53,
-      "discord_members": 526,
-      "facebook_members": null,
-      "market_cap": 4413181474.0,
-      "owner_count": 3682,
-      "detail_url": "https://allaaktier.se/bolag/ovzon"
+      "discord_members": 2471,
+      "facebook_members": 2874,
+      "market_cap": 4791022659.0,
+      "owner_count": 5788,
+      "detail_url": "https://allaaktier.se/bolag/sivers-semiconductors"
     },
     {
       "ticker": "FLEXQUBE",
@@ -295,22 +295,12 @@
     {
       "ticker": "OBDUCAT",
       "company_name": "Obducat",
-      "trend7d": 0.48,
+      "trend7d": 0.44,
       "discord_members": 738,
       "facebook_members": null,
       "market_cap": 443280563.0,
       "owner_count": 1501,
       "detail_url": "https://allaaktier.se/bolag/obducat"
-    },
-    {
-      "ticker": "TENEO-AI",
-      "company_name": "Teneo AI",
-      "trend7d": 0.46,
-      "discord_members": 242,
-      "facebook_members": 223,
-      "market_cap": 35825819.0,
-      "owner_count": 906,
-      "detail_url": "https://allaaktier.se/bolag/teneo-ai"
     },
     {
       "ticker": "SENZAGEN",
@@ -333,6 +323,16 @@
       "detail_url": "https://allaaktier.se/bolag/uswe-sports"
     },
     {
+      "ticker": "TENEO-AI",
+      "company_name": "Teneo AI",
+      "trend7d": 0.32,
+      "discord_members": 242,
+      "facebook_members": 223,
+      "market_cap": 35825819.0,
+      "owner_count": 906,
+      "detail_url": "https://allaaktier.se/bolag/teneo-ai"
+    },
+    {
       "ticker": "ZAPTEC",
       "company_name": "Zaptec",
       "trend7d": 0.31,
@@ -343,6 +343,16 @@
       "detail_url": "https://allaaktier.se/bolag/zaptec"
     },
     {
+      "ticker": "XSPRAY-PHARMA",
+      "company_name": "Xspray Pharma",
+      "trend7d": 0.31,
+      "discord_members": 496,
+      "facebook_members": 800,
+      "market_cap": 432958040.0,
+      "owner_count": 938,
+      "detail_url": "https://allaaktier.se/bolag/xspray-pharma"
+    },
+    {
       "ticker": "MRESELL",
       "company_name": "mResell",
       "trend7d": 0.3,
@@ -351,16 +361,6 @@
       "market_cap": 144688604.0,
       "owner_count": 803,
       "detail_url": "https://allaaktier.se/bolag/mresell"
-    },
-    {
-      "ticker": "MILDEF-GROUP",
-      "company_name": "Mildef Group",
-      "trend7d": 0.29,
-      "discord_members": 463,
-      "facebook_members": null,
-      "market_cap": 13988412325.0,
-      "owner_count": 7829,
-      "detail_url": "https://allaaktier.se/bolag/mildef-group"
     },
     {
       "ticker": "ONLINE-BRANDS-NORDIC",
@@ -383,16 +383,6 @@
       "detail_url": "https://allaaktier.se/bolag/cyclezyme"
     },
     {
-      "ticker": "XSPRAY-PHARMA",
-      "company_name": "Xspray Pharma",
-      "trend7d": 0.24,
-      "discord_members": 496,
-      "facebook_members": 800,
-      "market_cap": 432958040.0,
-      "owner_count": 938,
-      "detail_url": "https://allaaktier.se/bolag/xspray-pharma"
-    },
-    {
       "ticker": "ACCONEER",
       "company_name": "Acconeer",
       "trend7d": 0.24,
@@ -413,6 +403,16 @@
       "detail_url": "https://allaaktier.se/bolag/thinc"
     },
     {
+      "ticker": "MILDEF-GROUP",
+      "company_name": "Mildef Group",
+      "trend7d": 0.21,
+      "discord_members": 463,
+      "facebook_members": null,
+      "market_cap": 13988412325.0,
+      "owner_count": 7829,
+      "detail_url": "https://allaaktier.se/bolag/mildef-group"
+    },
+    {
       "ticker": "ANNEXIN-PHARMACEUTICALS",
       "company_name": "Annexin Pharmaceuticals",
       "trend7d": 0.18,
@@ -431,6 +431,16 @@
       "market_cap": 187657704.0,
       "owner_count": 1070,
       "detail_url": "https://allaaktier.se/bolag/prolight-diagnostics"
+    },
+    {
+      "ticker": "HACKSAW",
+      "company_name": "Hacksaw",
+      "trend7d": 0.18,
+      "discord_members": 469,
+      "facebook_members": null,
+      "market_cap": 16267274269.0,
+      "owner_count": 4523,
+      "detail_url": "https://allaaktier.se/bolag/hacksaw"
     },
     {
       "ticker": "CANDLES-SCANDINAVIA",
@@ -501,16 +511,6 @@
       "market_cap": 210576920.0,
       "owner_count": 337,
       "detail_url": "https://allaaktier.se/bolag/physitrack"
-    },
-    {
-      "ticker": "ENVAR",
-      "company_name": "Envar",
-      "trend7d": 0.12,
-      "discord_members": 90,
-      "facebook_members": null,
-      "market_cap": 577500000.0,
-      "owner_count": 561,
-      "detail_url": "https://allaaktier.se/bolag/envar"
     }
   ],
   "twitter_mentions": 0,
