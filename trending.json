@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:38:35.962364+00:00",
+  "generated_at": "2026-12-26T17:56:48.359134+00:00",
   "subreddits": [
     "aktier",
     "investingsweden",
@@ -433,6 +433,16 @@
       "detail_url": "https://allaaktier.se/bolag/prolight-diagnostics"
     },
     {
+      "ticker": "HACKSAW",
+      "company_name": "Hacksaw",
+      "trend7d": 0.18,
+      "discord_members": 469,
+      "facebook_members": null,
+      "market_cap": 16267274269.0,
+      "owner_count": 4523,
+      "detail_url": "https://allaaktier.se/bolag/hacksaw"
+    },
+    {
       "ticker": "CANDLES-SCANDINAVIA",
       "company_name": "Candles Scandinavia",
       "trend7d": 0.17,
@@ -441,16 +451,6 @@
       "market_cap": 297848130.0,
       "owner_count": 320,
       "detail_url": "https://allaaktier.se/bolag/candles-scandinavia"
-    },
-    {
-      "ticker": "VERVE-GROUP",
-      "company_name": "Verve Group",
-      "trend7d": 0.16,
-      "discord_members": 1526,
-      "facebook_members": 7609,
-      "market_cap": 1652962521.0,
-      "owner_count": 2030,
-      "detail_url": "https://allaaktier.se/bolag/verve-group"
     },
     {
       "ticker": "MAHVIE-MINERALS",
@@ -471,6 +471,16 @@
       "market_cap": 6156443.0,
       "owner_count": 446,
       "detail_url": "https://allaaktier.se/bolag/insplorion"
+    },
+    {
+      "ticker": "VERVE-GROUP",
+      "company_name": "Verve Group",
+      "trend7d": 0.14,
+      "discord_members": 1525,
+      "facebook_members": 7609,
+      "market_cap": 1652962521.0,
+      "owner_count": 2030,
+      "detail_url": "https://allaaktier.se/bolag/verve-group"
     },
     {
       "ticker": "TOURN-INTERNATIONAL",
@@ -501,38 +511,12 @@
       "market_cap": 210576920.0,
       "owner_count": 337,
       "detail_url": "https://allaaktier.se/bolag/physitrack"
-    },
-    {
-      "ticker": "ENVAR",
-      "company_name": "Envar",
-      "trend7d": 0.12,
-      "discord_members": 90,
-      "facebook_members": null,
-      "market_cap": 577500000.0,
-      "owner_count": 561,
-      "detail_url": "https://allaaktier.se/bolag/envar"
     }
   ],
   "twitter_mentions": 0,
   "window_hours": 72,
   "min_mentions": 2,
   "trending": [
-    {
-      "ticker": "NIBE-B",
-      "company_name": "Nibe Industrier B",
-      "sector": "Industrials",
-      "discovered": false,
-      "mentions": 2,
-      "velocity_mentions_per_day": 0.67,
-      "avg_sentiment": 0.444,
-      "avg_upvote_ratio": 0.5,
-      "label": "bullish",
-      "trending_score": 0.889,
-      "sample_posts": [
-        "https://www.flashback.org/sp96667607",
-        "https://www.flashback.org/sp96667772"
-      ]
-    },
     {
       "ticker": "VOLCAR-B",
       "company_name": "Volvo Cars B",
@@ -551,8 +535,8 @@
     }
   ],
   "stats": {
-    "total_posts_fetched": 82,
-    "tickers_with_any_mentions": 2,
+    "total_posts_fetched": 87,
+    "tickers_with_any_mentions": 1,
     "allaaktier_hot_count": 50,
     "twitter_mentions_count": 0
   }
