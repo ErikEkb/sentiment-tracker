@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:53:41.798693+00:00",
+  "generated_at": "2026-12-31T02:17:16.835599+00:00",
   "subreddits": [
     "aktier",
     "investingsweden",
@@ -45,8 +45,8 @@
     {
       "ticker": "VICORE-PHARMA",
       "company_name": "Vicore Pharma",
-      "trend7d": 3.97,
-      "discord_members": 1219,
+      "trend7d": 4.05,
+      "discord_members": 1224,
       "facebook_members": 289,
       "market_cap": 3454859982.0,
       "owner_count": 2324,
@@ -55,12 +55,22 @@
     {
       "ticker": "HACKSAW",
       "company_name": "Hacksaw",
-      "trend7d": 2.12,
+      "trend7d": 2.04,
       "discord_members": 468,
       "facebook_members": null,
       "market_cap": 17048103434.0,
       "owner_count": 4582,
       "detail_url": "https://allaaktier.se/bolag/hacksaw"
+    },
+    {
+      "ticker": "ANNEXIN-PHARMACEUTICALS",
+      "company_name": "Annexin Pharmaceuticals",
+      "trend7d": 1.53,
+      "discord_members": 389,
+      "facebook_members": null,
+      "market_cap": 102002729.0,
+      "owner_count": 316,
+      "detail_url": "https://allaaktier.se/bolag/annexin-pharmaceuticals"
     },
     {
       "ticker": "OBDUCAT",
@@ -83,16 +93,6 @@
       "detail_url": "https://allaaktier.se/bolag/sustainable-energy-solutions"
     },
     {
-      "ticker": "ANNEXIN-PHARMACEUTICALS",
-      "company_name": "Annexin Pharmaceuticals",
-      "trend7d": 1.36,
-      "discord_members": 387,
-      "facebook_members": null,
-      "market_cap": 102002729.0,
-      "owner_count": 316,
-      "detail_url": "https://allaaktier.se/bolag/annexin-pharmaceuticals"
-    },
-    {
       "ticker": "FLEXQUBE",
       "company_name": "FlexQube",
       "trend7d": 1.3,
@@ -113,24 +113,24 @@
       "detail_url": "https://allaaktier.se/bolag/international-petroleum"
     },
     {
-      "ticker": "GAPWAVES",
-      "company_name": "Gapwaves",
-      "trend7d": 1.1,
-      "discord_members": 886,
-      "facebook_members": 1447,
-      "market_cap": 219327066.0,
-      "owner_count": 1011,
-      "detail_url": "https://allaaktier.se/bolag/gapwaves"
-    },
-    {
       "ticker": "OREXO",
       "company_name": "Orexo",
-      "trend7d": 1.04,
-      "discord_members": 511,
+      "trend7d": 1.1,
+      "discord_members": 512,
       "facebook_members": 503,
       "market_cap": 187835473.0,
       "owner_count": 864,
       "detail_url": "https://allaaktier.se/bolag/orexo"
+    },
+    {
+      "ticker": "GAPWAVES",
+      "company_name": "Gapwaves",
+      "trend7d": 1.1,
+      "discord_members": 885,
+      "facebook_members": 1447,
+      "market_cap": 219327066.0,
+      "owner_count": 1011,
+      "detail_url": "https://allaaktier.se/bolag/gapwaves"
     },
     {
       "ticker": "OXE-MARINE",
@@ -183,6 +183,16 @@
       "detail_url": "https://allaaktier.se/bolag/bioinvent-international"
     },
     {
+      "ticker": "HILBERT-GROUP",
+      "company_name": "Hilbert Group",
+      "trend7d": 0.76,
+      "discord_members": 307,
+      "facebook_members": null,
+      "market_cap": 20158889.0,
+      "owner_count": 1477,
+      "detail_url": "https://allaaktier.se/bolag/hilbert-group"
+    },
+    {
       "ticker": "NYAB",
       "company_name": "NYAB",
       "trend7d": 0.69,
@@ -213,16 +223,6 @@
       "detail_url": "https://allaaktier.se/bolag/soder-sportfiske"
     },
     {
-      "ticker": "HILBERT-GROUP",
-      "company_name": "Hilbert Group",
-      "trend7d": 0.65,
-      "discord_members": 307,
-      "facebook_members": null,
-      "market_cap": 20158889.0,
-      "owner_count": 1477,
-      "detail_url": "https://allaaktier.se/bolag/hilbert-group"
-    },
-    {
       "ticker": "AVSALT",
       "company_name": "Avsalt",
       "trend7d": 0.64,
@@ -243,26 +243,6 @@
       "detail_url": "https://allaaktier.se/bolag/online-brands-nordic"
     },
     {
-      "ticker": "KLARNA",
-      "company_name": "Klarna",
-      "trend7d": 0.61,
-      "discord_members": 98,
-      "facebook_members": null,
-      "market_cap": 58105733471.3,
-      "owner_count": 6826,
-      "detail_url": "https://allaaktier.se/bolag/klarna"
-    },
-    {
-      "ticker": "ELICERA-THERAPEUTICS",
-      "company_name": "Elicera Therapeutics",
-      "trend7d": 0.6,
-      "discord_members": 1010,
-      "facebook_members": 129,
-      "market_cap": 125464389.0,
-      "owner_count": 1233,
-      "detail_url": "https://allaaktier.se/bolag/elicera-therapeutics"
-    },
-    {
       "ticker": "FREJA-EID",
       "company_name": "Freja eID",
       "trend7d": 0.59,
@@ -273,6 +253,16 @@
       "detail_url": "https://allaaktier.se/bolag/freja-eid"
     },
     {
+      "ticker": "ELICERA-THERAPEUTICS",
+      "company_name": "Elicera Therapeutics",
+      "trend7d": 0.56,
+      "discord_members": 1010,
+      "facebook_members": 129,
+      "market_cap": 125464389.0,
+      "owner_count": 1233,
+      "detail_url": "https://allaaktier.se/bolag/elicera-therapeutics"
+    },
+    {
       "ticker": "MILDEF-GROUP",
       "company_name": "Mildef Group",
       "trend7d": 0.5,
@@ -281,16 +271,6 @@
       "market_cap": 14483118723.0,
       "owner_count": 7865,
       "detail_url": "https://allaaktier.se/bolag/mildef-group"
-    },
-    {
-      "ticker": "AI-REVENUE-ASSISTANT-SOFTWARE",
-      "company_name": "AI Revenue Assistant Software",
-      "trend7d": 0.48,
-      "discord_members": 170,
-      "facebook_members": null,
-      "market_cap": 99802967.0,
-      "owner_count": 293,
-      "detail_url": "https://allaaktier.se/bolag/ai-revenue-assistant-software"
     },
     {
       "ticker": "MEDIVIR",
@@ -373,6 +353,16 @@
       "detail_url": "https://allaaktier.se/bolag/embeddedart"
     },
     {
+      "ticker": "AI-REVENUE-ASSISTANT-SOFTWARE",
+      "company_name": "AI Revenue Assistant Software",
+      "trend7d": 0.29,
+      "discord_members": 170,
+      "facebook_members": null,
+      "market_cap": 99802967.0,
+      "owner_count": 293,
+      "detail_url": "https://allaaktier.se/bolag/ai-revenue-assistant-software"
+    },
+    {
       "ticker": "I-TECH",
       "company_name": "I-Tech",
       "trend7d": 0.27,
@@ -413,16 +403,6 @@
       "detail_url": "https://allaaktier.se/bolag/ctek"
     },
     {
-      "ticker": "DISTRICT-METALS-CORP",
-      "company_name": "District Metals Corp",
-      "trend7d": 0.23,
-      "discord_members": 537,
-      "facebook_members": null,
-      "market_cap": 347550090.0,
-      "owner_count": 477,
-      "detail_url": "https://allaaktier.se/bolag/district-metals-corp"
-    },
-    {
       "ticker": "WAYSTREAM",
       "company_name": "Waystream",
       "trend7d": 0.22,
@@ -451,16 +431,6 @@
       "market_cap": 3014600468.0,
       "owner_count": 1337,
       "detail_url": "https://allaaktier.se/bolag/swedencare"
-    },
-    {
-      "ticker": "SAAB",
-      "company_name": "SAAB",
-      "trend7d": 0.2,
-      "discord_members": 674,
-      "facebook_members": null,
-      "market_cap": 418568223776.0,
-      "owner_count": 55018,
-      "detail_url": "https://allaaktier.se/bolag/saab"
     },
     {
       "ticker": "CYNCA",
@@ -503,6 +473,16 @@
       "detail_url": "https://allaaktier.se/bolag/investor"
     },
     {
+      "ticker": "DISTRICT-METALS-CORP",
+      "company_name": "District Metals Corp",
+      "trend7d": 0.17,
+      "discord_members": 536,
+      "facebook_members": null,
+      "market_cap": 347550090.0,
+      "owner_count": 477,
+      "detail_url": "https://allaaktier.se/bolag/district-metals-corp"
+    },
+    {
       "ticker": "MEDCLAIR-INVEST",
       "company_name": "Medclair Invest",
       "trend7d": 0.16,
@@ -511,15 +491,53 @@
       "market_cap": 252945877.0,
       "owner_count": 357,
       "detail_url": "https://allaaktier.se/bolag/medclair-invest"
+    },
+    {
+      "ticker": "DEVYSER-DIAGNOSTICS",
+      "company_name": "Devyser Diagnostics",
+      "trend7d": 0.16,
+      "discord_members": 140,
+      "facebook_members": null,
+      "market_cap": 1097837390.0,
+      "owner_count": 566,
+      "detail_url": "https://allaaktier.se/bolag/devyser-diagnostics"
+    },
+    {
+      "ticker": "SAFE-AT-SEA",
+      "company_name": "Safe at Sea",
+      "trend7d": 0.16,
+      "discord_members": 57,
+      "facebook_members": null,
+      "market_cap": 38249449.0,
+      "owner_count": 156,
+      "detail_url": "https://allaaktier.se/bolag/safe-at-sea"
     }
   ],
   "twitter_mentions": 0,
   "window_hours": 72,
   "min_mentions": 2,
-  "trending": [],
+  "trending": [
+    {
+      "ticker": "GARO",
+      "company_name": "Garo",
+      "sector": "Discovered",
+      "discovered": true,
+      "mentions": 3,
+      "velocity_mentions_per_day": 1.0,
+      "avg_sentiment": 0.333,
+      "avg_upvote_ratio": 0.5,
+      "label": "bullish",
+      "trending_score": 1.0,
+      "sample_posts": [
+        "https://www.flashback.org/sp96702345",
+        "https://www.flashback.org/sp96702710",
+        "https://www.flashback.org/sp96702779"
+      ]
+    }
+  ],
   "stats": {
-    "total_posts_fetched": 61,
-    "tickers_with_any_mentions": 0,
+    "total_posts_fetched": 63,
+    "tickers_with_any_mentions": 2,
     "allaaktier_hot_count": 50,
     "twitter_mentions_count": 0
   }
