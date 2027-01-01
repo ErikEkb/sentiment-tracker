@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:30:52.565510+00:00",
+  "generated_at": "2027-01-01T22:36:26.200772+00:00",
   "subreddits": [
     "aktier",
     "investingsweden",
@@ -45,8 +45,8 @@
     {
       "ticker": "VICORE-PHARMA",
       "company_name": "Vicore Pharma",
-      "trend7d": 5.15,
-      "discord_members": 1233,
+      "trend7d": 5.26,
+      "discord_members": 1237,
       "facebook_members": 289,
       "market_cap": 3454859982.0,
       "owner_count": 2352,
@@ -103,16 +103,6 @@
       "detail_url": "https://allaaktier.se/bolag/medivir"
     },
     {
-      "ticker": "YUBICO",
-      "company_name": "Yubico",
-      "trend7d": 1.87,
-      "discord_members": 223,
-      "facebook_members": null,
-      "market_cap": 28066646160.0,
-      "owner_count": 3602,
-      "detail_url": "https://allaaktier.se/bolag/yubico"
-    },
-    {
       "ticker": "MRESELL",
       "company_name": "mResell",
       "trend7d": 1.78,
@@ -121,6 +111,16 @@
       "market_cap": 161512860.0,
       "owner_count": 807,
       "detail_url": "https://allaaktier.se/bolag/mresell"
+    },
+    {
+      "ticker": "YUBICO",
+      "company_name": "Yubico",
+      "trend7d": 1.72,
+      "discord_members": 222,
+      "facebook_members": null,
+      "market_cap": 28066646160.0,
+      "owner_count": 3602,
+      "detail_url": "https://allaaktier.se/bolag/yubico"
     },
     {
       "ticker": "SUSTAINABLE-ENERGY-SOLUTIONS",
@@ -243,6 +243,16 @@
       "detail_url": "https://allaaktier.se/bolag/oxe-marine"
     },
     {
+      "ticker": "MILDEF-GROUP",
+      "company_name": "Mildef Group",
+      "trend7d": 0.71,
+      "discord_members": 465,
+      "facebook_members": null,
+      "market_cap": 14483118723.0,
+      "owner_count": 7879,
+      "detail_url": "https://allaaktier.se/bolag/mildef-group"
+    },
+    {
       "ticker": "FREJA-EID",
       "company_name": "Freja eID",
       "trend7d": 0.7,
@@ -251,16 +261,6 @@
       "market_cap": 754382525.0,
       "owner_count": 718,
       "detail_url": "https://allaaktier.se/bolag/freja-eid"
-    },
-    {
-      "ticker": "MILDEF-GROUP",
-      "company_name": "Mildef Group",
-      "trend7d": 0.64,
-      "discord_members": 464,
-      "facebook_members": null,
-      "market_cap": 14483118723.0,
-      "owner_count": 7879,
-      "detail_url": "https://allaaktier.se/bolag/mildef-group"
     },
     {
       "ticker": "GRUVAKTIEBOLAGET-VISCARIA",
@@ -383,24 +383,24 @@
       "detail_url": "https://allaaktier.se/bolag/i-tech"
     },
     {
-      "ticker": "SWEDENCARE",
-      "company_name": "Swedencare",
-      "trend7d": 0.28,
-      "discord_members": 309,
-      "facebook_members": null,
-      "market_cap": 3014600468.0,
-      "owner_count": 1339,
-      "detail_url": "https://allaaktier.se/bolag/swedencare"
-    },
-    {
       "ticker": "KLARIA-PHARMA",
       "company_name": "Klaria Pharma",
-      "trend7d": 0.26,
-      "discord_members": 834,
+      "trend7d": 0.3,
+      "discord_members": 835,
       "facebook_members": null,
       "market_cap": 262572063.0,
       "owner_count": 815,
       "detail_url": "https://allaaktier.se/bolag/klaria-pharma"
+    },
+    {
+      "ticker": "INVESTOR",
+      "company_name": "Investor",
+      "trend7d": 0.29,
+      "discord_members": 434,
+      "facebook_members": null,
+      "market_cap": 1300365831388.0,
+      "owner_count": 18382,
+      "detail_url": "https://allaaktier.se/bolag/investor"
     },
     {
       "ticker": "ZENERGY",
@@ -423,16 +423,6 @@
       "detail_url": "https://allaaktier.se/bolag/ai-revenue-assistant-software"
     },
     {
-      "ticker": "INVESTOR",
-      "company_name": "Investor",
-      "trend7d": 0.21,
-      "discord_members": 433,
-      "facebook_members": null,
-      "market_cap": 1300365831388.0,
-      "owner_count": 18382,
-      "detail_url": "https://allaaktier.se/bolag/investor"
-    },
-    {
       "ticker": "CHARGEPANEL",
       "company_name": "ChargePanel",
       "trend7d": 0.19,
@@ -441,6 +431,16 @@
       "market_cap": 117662838.0,
       "owner_count": 360,
       "detail_url": "https://allaaktier.se/bolag/chargepanel"
+    },
+    {
+      "ticker": "SWEDENCARE",
+      "company_name": "Swedencare",
+      "trend7d": 0.18,
+      "discord_members": 308,
+      "facebook_members": null,
+      "market_cap": 3014600468.0,
+      "owner_count": 1339,
+      "detail_url": "https://allaaktier.se/bolag/swedencare"
     },
     {
       "ticker": "LANE-CAPITAL",
@@ -552,8 +552,8 @@
     }
   ],
   "stats": {
-    "total_posts_fetched": 68,
-    "tickers_with_any_mentions": 3,
+    "total_posts_fetched": 66,
+    "tickers_with_any_mentions": 2,
     "allaaktier_hot_count": 50,
     "twitter_mentions_count": 0
   }
