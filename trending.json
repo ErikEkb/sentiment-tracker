@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:05:29.603457+00:00",
+  "generated_at": "2027-01-01T07:56:51.402998+00:00",
   "subreddits": [
     "aktier",
     "investingsweden",
@@ -15,7 +15,7 @@
     {
       "ticker": "ADVENICA",
       "company_name": "Advenica",
-      "trend7d": 12.34,
+      "trend7d": 11.84,
       "discord_members": 75,
       "facebook_members": 53,
       "market_cap": 1257996683.0,
@@ -45,8 +45,8 @@
     {
       "ticker": "VICORE-PHARMA",
       "company_name": "Vicore Pharma",
-      "trend7d": 5.09,
-      "discord_members": 1232,
+      "trend7d": 5.15,
+      "discord_members": 1233,
       "facebook_members": 289,
       "market_cap": 3454859982.0,
       "owner_count": 2352,
@@ -73,6 +73,16 @@
       "detail_url": "https://allaaktier.se/bolag/calviks"
     },
     {
+      "ticker": "ANNEXIN-PHARMACEUTICALS",
+      "company_name": "Annexin Pharmaceuticals",
+      "trend7d": 2.79,
+      "discord_members": 392,
+      "facebook_members": null,
+      "market_cap": 102002729.0,
+      "owner_count": 319,
+      "detail_url": "https://allaaktier.se/bolag/annexin-pharmaceuticals"
+    },
+    {
       "ticker": "HACKSAW",
       "company_name": "Hacksaw",
       "trend7d": 2.76,
@@ -83,19 +93,9 @@
       "detail_url": "https://allaaktier.se/bolag/hacksaw"
     },
     {
-      "ticker": "ANNEXIN-PHARMACEUTICALS",
-      "company_name": "Annexin Pharmaceuticals",
-      "trend7d": 2.7,
-      "discord_members": 391,
-      "facebook_members": null,
-      "market_cap": 102002729.0,
-      "owner_count": 319,
-      "detail_url": "https://allaaktier.se/bolag/annexin-pharmaceuticals"
-    },
-    {
       "ticker": "MEDIVIR",
       "company_name": "Medivir",
-      "trend7d": 2.46,
+      "trend7d": 2.4,
       "discord_members": 520,
       "facebook_members": null,
       "market_cap": 1434655773.0,
@@ -146,7 +146,7 @@
       "ticker": "OREXO",
       "company_name": "Orexo",
       "trend7d": 1.38,
-      "discord_members": 511,
+      "discord_members": 512,
       "facebook_members": 503,
       "market_cap": 187835473.0,
       "owner_count": 871,
@@ -161,16 +161,6 @@
       "market_cap": 219327066.0,
       "owner_count": 1013,
       "detail_url": "https://allaaktier.se/bolag/gapwaves"
-    },
-    {
-      "ticker": "COFFEE-STAIN",
-      "company_name": "Coffee Stain",
-      "trend7d": 1.07,
-      "discord_members": 37,
-      "facebook_members": null,
-      "market_cap": 4566694346.0,
-      "owner_count": 8919,
-      "detail_url": "https://allaaktier.se/bolag/coffee-stain"
     },
     {
       "ticker": "INTERNATIONAL-PETROLEUM",
@@ -253,16 +243,6 @@
       "detail_url": "https://allaaktier.se/bolag/freja-eid"
     },
     {
-      "ticker": "PARADOX-INTERACTIVE",
-      "company_name": "Paradox Interactive",
-      "trend7d": 0.65,
-      "discord_members": 70,
-      "facebook_members": null,
-      "market_cap": 14227421467.0,
-      "owner_count": 2597,
-      "detail_url": "https://allaaktier.se/bolag/paradox-interactive"
-    },
-    {
       "ticker": "MILDEF-GROUP",
       "company_name": "Mildef Group",
       "trend7d": 0.64,
@@ -271,16 +251,6 @@
       "market_cap": 14483118723.0,
       "owner_count": 7879,
       "detail_url": "https://allaaktier.se/bolag/mildef-group"
-    },
-    {
-      "ticker": "GRUVAKTIEBOLAGET-VISCARIA",
-      "company_name": "Gruvaktiebolaget Viscaria",
-      "trend7d": 0.63,
-      "discord_members": 1238,
-      "facebook_members": 3706,
-      "market_cap": 5875849739.0,
-      "owner_count": 4112,
-      "detail_url": "https://allaaktier.se/bolag/gruvaktiebolaget-viscaria"
     },
     {
       "ticker": "SODER-SPORTFISKE",
@@ -293,9 +263,19 @@
       "detail_url": "https://allaaktier.se/bolag/soder-sportfiske"
     },
     {
+      "ticker": "GRUVAKTIEBOLAGET-VISCARIA",
+      "company_name": "Gruvaktiebolaget Viscaria",
+      "trend7d": 0.61,
+      "discord_members": 1238,
+      "facebook_members": 3706,
+      "market_cap": 5875849739.0,
+      "owner_count": 4112,
+      "detail_url": "https://allaaktier.se/bolag/gruvaktiebolaget-viscaria"
+    },
+    {
       "ticker": "ELICERA-THERAPEUTICS",
       "company_name": "Elicera Therapeutics",
-      "trend7d": 0.58,
+      "trend7d": 0.55,
       "discord_members": 1010,
       "facebook_members": 129,
       "market_cap": 125464389.0,
@@ -345,22 +325,12 @@
     {
       "ticker": "CIBUS-NORDIC-REAL-ESTATE",
       "company_name": "Cibus Nordic Real Estate",
-      "trend7d": 0.47,
-      "discord_members": 671,
+      "trend7d": 0.42,
+      "discord_members": 670,
       "facebook_members": 161,
       "market_cap": 11348395721.0,
       "owner_count": 14996,
       "detail_url": "https://allaaktier.se/bolag/cibus-nordic-real-estate"
-    },
-    {
-      "ticker": "BAHNHOF",
-      "company_name": "Bahnhof",
-      "trend7d": 0.4,
-      "discord_members": 80,
-      "facebook_members": null,
-      "market_cap": 6669038060.0,
-      "owner_count": 42,
-      "detail_url": "https://allaaktier.se/bolag/bahnhof"
     },
     {
       "ticker": "ECOMB",
@@ -403,24 +373,14 @@
       "detail_url": "https://allaaktier.se/bolag/i-tech"
     },
     {
-      "ticker": "KLARIA-PHARMA",
-      "company_name": "Klaria Pharma",
-      "trend7d": 0.3,
-      "discord_members": 835,
-      "facebook_members": null,
-      "market_cap": 262572063.0,
-      "owner_count": 815,
-      "detail_url": "https://allaaktier.se/bolag/klaria-pharma"
-    },
-    {
-      "ticker": "INVESTOR",
-      "company_name": "Investor",
-      "trend7d": 0.29,
-      "discord_members": 434,
-      "facebook_members": null,
-      "market_cap": 1300365831388.0,
-      "owner_count": 18382,
-      "detail_url": "https://allaaktier.se/bolag/investor"
+      "ticker": "ALZECURE-PHARMA",
+      "company_name": "AlzeCure Pharma",
+      "trend7d": 0.32,
+      "discord_members": 325,
+      "facebook_members": 12,
+      "market_cap": 922418297.0,
+      "owner_count": 1076,
+      "detail_url": "https://allaaktier.se/bolag/alzecure-pharma"
     },
     {
       "ticker": "SWEDENCARE",
@@ -433,6 +393,16 @@
       "detail_url": "https://allaaktier.se/bolag/swedencare"
     },
     {
+      "ticker": "KLARIA-PHARMA",
+      "company_name": "Klaria Pharma",
+      "trend7d": 0.26,
+      "discord_members": 834,
+      "facebook_members": null,
+      "market_cap": 262572063.0,
+      "owner_count": 815,
+      "detail_url": "https://allaaktier.se/bolag/klaria-pharma"
+    },
+    {
       "ticker": "ZENERGY",
       "company_name": "Zenergy",
       "trend7d": 0.26,
@@ -443,34 +413,14 @@
       "detail_url": "https://allaaktier.se/bolag/zenergy"
     },
     {
-      "ticker": "CTEK",
-      "company_name": "CTEK",
-      "trend7d": 0.22,
-      "discord_members": 147,
+      "ticker": "INVESTOR",
+      "company_name": "Investor",
+      "trend7d": 0.21,
+      "discord_members": 433,
       "facebook_members": null,
-      "market_cap": 1230182914.0,
-      "owner_count": 1184,
-      "detail_url": "https://allaaktier.se/bolag/ctek"
-    },
-    {
-      "ticker": "AI-REVENUE-ASSISTANT-SOFTWARE",
-      "company_name": "AI Revenue Assistant Software",
-      "trend7d": 0.22,
-      "discord_members": 170,
-      "facebook_members": null,
-      "market_cap": 99802967.0,
-      "owner_count": 293,
-      "detail_url": "https://allaaktier.se/bolag/ai-revenue-assistant-software"
-    },
-    {
-      "ticker": "ALZECURE-PHARMA",
-      "company_name": "AlzeCure Pharma",
-      "trend7d": 0.22,
-      "discord_members": 325,
-      "facebook_members": 12,
-      "market_cap": 922418297.0,
-      "owner_count": 1076,
-      "detail_url": "https://allaaktier.se/bolag/alzecure-pharma"
+      "market_cap": 1300365831388.0,
+      "owner_count": 18382,
+      "detail_url": "https://allaaktier.se/bolag/investor"
     },
     {
       "ticker": "CHARGEPANEL",
@@ -481,16 +431,6 @@
       "market_cap": 117662838.0,
       "owner_count": 360,
       "detail_url": "https://allaaktier.se/bolag/chargepanel"
-    },
-    {
-      "ticker": "VIDHANCE",
-      "company_name": "Vidhance",
-      "trend7d": 0.19,
-      "discord_members": 422,
-      "facebook_members": 1418,
-      "market_cap": 34798743.0,
-      "owner_count": 379,
-      "detail_url": "https://allaaktier.se/bolag/vidhance"
     },
     {
       "ticker": "LANE-CAPITAL",
@@ -511,6 +451,66 @@
       "market_cap": 455064411.0,
       "owner_count": 1012,
       "detail_url": "https://allaaktier.se/bolag/white-pearl-technology"
+    },
+    {
+      "ticker": "MEDCLAIR-INVEST",
+      "company_name": "Medclair Invest",
+      "trend7d": 0.16,
+      "discord_members": 883,
+      "facebook_members": null,
+      "market_cap": 252945877.0,
+      "owner_count": 357,
+      "detail_url": "https://allaaktier.se/bolag/medclair-invest"
+    },
+    {
+      "ticker": "CLOETTA",
+      "company_name": "Cloetta",
+      "trend7d": 0.16,
+      "discord_members": 49,
+      "facebook_members": null,
+      "market_cap": 17418174695.0,
+      "owner_count": 5653,
+      "detail_url": "https://allaaktier.se/bolag/cloetta"
+    },
+    {
+      "ticker": "PARADOX-INTERACTIVE",
+      "company_name": "Paradox Interactive",
+      "trend7d": 0.16,
+      "discord_members": 70,
+      "facebook_members": null,
+      "market_cap": 14227421467.0,
+      "owner_count": 2597,
+      "detail_url": "https://allaaktier.se/bolag/paradox-interactive"
+    },
+    {
+      "ticker": "SAFE-AT-SEA",
+      "company_name": "Safe at Sea",
+      "trend7d": 0.16,
+      "discord_members": 57,
+      "facebook_members": null,
+      "market_cap": 38249449.0,
+      "owner_count": 156,
+      "detail_url": "https://allaaktier.se/bolag/safe-at-sea"
+    },
+    {
+      "ticker": "NANEXA",
+      "company_name": "Nanexa",
+      "trend7d": 0.16,
+      "discord_members": 1488,
+      "facebook_members": 195,
+      "market_cap": 2135614495.0,
+      "owner_count": 2618,
+      "detail_url": "https://allaaktier.se/bolag/nanexa"
+    },
+    {
+      "ticker": "VAXXA",
+      "company_name": "Vaxxa",
+      "trend7d": 0.15,
+      "discord_members": 110,
+      "facebook_members": null,
+      "market_cap": 12880102.0,
+      "owner_count": 268,
+      "detail_url": "https://allaaktier.se/bolag/vaxxa"
     }
   ],
   "twitter_mentions": 0,
@@ -568,7 +568,7 @@
     }
   ],
   "stats": {
-    "total_posts_fetched": 68,
+    "total_posts_fetched": 71,
     "tickers_with_any_mentions": 5,
     "allaaktier_hot_count": 50,
     "twitter_mentions_count": 0
