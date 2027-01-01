@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:30:02.106402+00:00",
+  "generated_at": "2027-01-01T00:05:29.603457+00:00",
   "subreddits": [
     "aktier",
     "investingsweden",
@@ -45,8 +45,8 @@
     {
       "ticker": "VICORE-PHARMA",
       "company_name": "Vicore Pharma",
-      "trend7d": 5.06,
-      "discord_members": 1231,
+      "trend7d": 5.09,
+      "discord_members": 1232,
       "facebook_members": 289,
       "market_cap": 3454859982.0,
       "owner_count": 2352,
@@ -183,6 +183,16 @@
       "detail_url": "https://allaaktier.se/bolag/international-petroleum"
     },
     {
+      "ticker": "BIOINVENT-INTERNATIONAL",
+      "company_name": "BioInvent International",
+      "trend7d": 0.88,
+      "discord_members": 728,
+      "facebook_members": 19,
+      "market_cap": 699829390.0,
+      "owner_count": 1490,
+      "detail_url": "https://allaaktier.se/bolag/bioinvent-international"
+    },
+    {
       "ticker": "NYAB",
       "company_name": "NYAB",
       "trend7d": 0.87,
@@ -191,16 +201,6 @@
       "market_cap": 5889322246.0,
       "owner_count": 2029,
       "detail_url": "https://allaaktier.se/bolag/nyab"
-    },
-    {
-      "ticker": "BIOINVENT-INTERNATIONAL",
-      "company_name": "BioInvent International",
-      "trend7d": 0.83,
-      "discord_members": 727,
-      "facebook_members": 19,
-      "market_cap": 699829390.0,
-      "owner_count": 1490,
-      "detail_url": "https://allaaktier.se/bolag/bioinvent-international"
     },
     {
       "ticker": "UNIBAP",
@@ -493,14 +493,14 @@
       "detail_url": "https://allaaktier.se/bolag/vidhance"
     },
     {
-      "ticker": "NANEXA",
-      "company_name": "Nanexa",
+      "ticker": "LANE-CAPITAL",
+      "company_name": "Lane Capital",
       "trend7d": 0.18,
-      "discord_members": 1488,
-      "facebook_members": 195,
-      "market_cap": 2135614495.0,
-      "owner_count": 2618,
-      "detail_url": "https://allaaktier.se/bolag/nanexa"
+      "discord_members": 71,
+      "facebook_members": null,
+      "market_cap": 9190568.0,
+      "owner_count": 240,
+      "detail_url": "https://allaaktier.se/bolag/lane-capital"
     },
     {
       "ticker": "WHITE-PEARL-TECHNOLOGY",
@@ -518,26 +518,58 @@
   "min_mentions": 2,
   "trending": [
     {
-      "ticker": "GARO",
-      "company_name": "Garo",
+      "ticker": "VALUNO",
+      "company_name": "Valuno Group",
       "sector": "Discovered",
       "discovered": true,
-      "mentions": 3,
-      "velocity_mentions_per_day": 1.0,
-      "avg_sentiment": 0.333,
+      "mentions": 10,
+      "velocity_mentions_per_day": 3.33,
+      "avg_sentiment": 0.2,
+      "avg_upvote_ratio": 0.5,
+      "label": "bullish",
+      "trending_score": 2.0,
+      "sample_posts": [
+        "https://www.flashback.org/sp96704740",
+        "https://www.flashback.org/sp96709770",
+        "https://www.flashback.org/sp96709851"
+      ]
+    },
+    {
+      "ticker": "VISC",
+      "company_name": "Viscaria",
+      "sector": "Discovered",
+      "discovered": true,
+      "mentions": 2,
+      "velocity_mentions_per_day": 0.67,
+      "avg_sentiment": 1.0,
+      "avg_upvote_ratio": 0.5,
+      "label": "bullish",
+      "trending_score": 2.0,
+      "sample_posts": [
+        "https://www.flashback.org/sp96703709",
+        "https://www.flashback.org/sp96710892"
+      ]
+    },
+    {
+      "ticker": "YUBICO",
+      "company_name": "Yubico",
+      "sector": "Discovered",
+      "discovered": true,
+      "mentions": 2,
+      "velocity_mentions_per_day": 0.67,
+      "avg_sentiment": 0.5,
       "avg_upvote_ratio": 0.5,
       "label": "bullish",
       "trending_score": 1.0,
       "sample_posts": [
-        "https://www.flashback.org/sp96702345",
-        "https://www.flashback.org/sp96702710",
-        "https://www.flashback.org/sp96702779"
+        "https://www.flashback.org/sp96713658",
+        "https://www.flashback.org/sp96713683"
       ]
     }
   ],
   "stats": {
-    "total_posts_fetched": 70,
-    "tickers_with_any_mentions": 2,
+    "total_posts_fetched": 68,
+    "tickers_with_any_mentions": 5,
     "allaaktier_hot_count": 50,
     "twitter_mentions_count": 0
   }
