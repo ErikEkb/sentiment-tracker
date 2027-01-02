@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:36:26.200772+00:00",
+  "generated_at": "2027-01-02T03:10:44.921112+00:00",
   "subreddits": [
     "aktier",
     "investingsweden",
@@ -145,7 +145,7 @@
     {
       "ticker": "OREXO",
       "company_name": "Orexo",
-      "trend7d": 1.38,
+      "trend7d": 1.31,
       "discord_members": 512,
       "facebook_members": 503,
       "market_cap": 187835473.0,
@@ -185,7 +185,7 @@
     {
       "ticker": "BIOINVENT-INTERNATIONAL",
       "company_name": "BioInvent International",
-      "trend7d": 0.92,
+      "trend7d": 0.88,
       "discord_members": 729,
       "facebook_members": 19,
       "market_cap": 699829390.0,
@@ -363,6 +363,16 @@
       "detail_url": "https://allaaktier.se/bolag/paxman"
     },
     {
+      "ticker": "WHITE-PEARL-TECHNOLOGY",
+      "company_name": "White Pearl Technology",
+      "trend7d": 0.34,
+      "discord_members": 202,
+      "facebook_members": null,
+      "market_cap": 455064411.0,
+      "owner_count": 1012,
+      "detail_url": "https://allaaktier.se/bolag/white-pearl-technology"
+    },
+    {
       "ticker": "ALZECURE-PHARMA",
       "company_name": "AlzeCure Pharma",
       "trend7d": 0.32,
@@ -463,16 +473,6 @@
       "detail_url": "https://allaaktier.se/bolag/nanexa"
     },
     {
-      "ticker": "WHITE-PEARL-TECHNOLOGY",
-      "company_name": "White Pearl Technology",
-      "trend7d": 0.17,
-      "discord_members": 202,
-      "facebook_members": null,
-      "market_cap": 455064411.0,
-      "owner_count": 1012,
-      "detail_url": "https://allaaktier.se/bolag/white-pearl-technology"
-    },
-    {
       "ticker": "MEDCLAIR-INVEST",
       "company_name": "Medclair Invest",
       "trend7d": 0.16,
@@ -522,9 +522,9 @@
       "company_name": "Valuno Group",
       "sector": "Discovered",
       "discovered": true,
-      "mentions": 9,
-      "velocity_mentions_per_day": 3.0,
-      "avg_sentiment": 0.222,
+      "mentions": 11,
+      "velocity_mentions_per_day": 3.67,
+      "avg_sentiment": 0.182,
       "avg_upvote_ratio": 0.5,
       "label": "bullish",
       "trending_score": 2.0,
@@ -535,25 +535,43 @@
       ]
     },
     {
+      "ticker": "SES",
+      "company_name": "Scandinavian Enviro Systems AB",
+      "sector": "Unknown",
+      "discovered": false,
+      "mentions": 3,
+      "velocity_mentions_per_day": 1.0,
+      "avg_sentiment": 0.333,
+      "avg_upvote_ratio": 0.5,
+      "label": "bullish",
+      "trending_score": 1.0,
+      "sample_posts": [
+        "https://www.flashback.org/sp96718588",
+        "https://www.flashback.org/sp96720103",
+        "https://www.flashback.org/sp96720201"
+      ]
+    },
+    {
       "ticker": "YUBICO",
       "company_name": "Yubico",
       "sector": "Discovered",
       "discovered": true,
-      "mentions": 2,
-      "velocity_mentions_per_day": 0.67,
-      "avg_sentiment": 0.5,
+      "mentions": 3,
+      "velocity_mentions_per_day": 1.0,
+      "avg_sentiment": 0.333,
       "avg_upvote_ratio": 0.5,
       "label": "bullish",
       "trending_score": 1.0,
       "sample_posts": [
         "https://www.flashback.org/sp96713658",
-        "https://www.flashback.org/sp96713683"
+        "https://www.flashback.org/sp96713683",
+        "https://www.flashback.org/sp96721222"
       ]
     }
   ],
   "stats": {
-    "total_posts_fetched": 66,
-    "tickers_with_any_mentions": 2,
+    "total_posts_fetched": 68,
+    "tickers_with_any_mentions": 4,
     "allaaktier_hot_count": 50,
     "twitter_mentions_count": 0
   }
